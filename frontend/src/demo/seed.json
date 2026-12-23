@@ -1,0 +1,1218 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "nickname": "系统管理员",
+      "avatar": null,
+      "email": null,
+      "phone": null,
+      "role": "ADMIN",
+      "status": 1
+    },
+    {
+      "id": 2,
+      "username": "demo",
+      "password": "123456",
+      "nickname": "旅行达人",
+      "avatar": null,
+      "email": null,
+      "phone": null,
+      "role": "USER",
+      "status": 1
+    }
+  ],
+  "categories": [
+    {
+      "id": 12,
+      "name": "亲子家庭",
+      "type": "AUDIENCE",
+      "sort": 1,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 13,
+      "name": "情侣约会",
+      "type": "AUDIENCE",
+      "sort": 2,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 14,
+      "name": "朋友结伴",
+      "type": "AUDIENCE",
+      "sort": 3,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 15,
+      "name": "独自旅行",
+      "type": "AUDIENCE",
+      "sort": 4,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 1,
+      "name": "华东",
+      "type": "REGION",
+      "sort": 1,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 2,
+      "name": "华北",
+      "type": "REGION",
+      "sort": 2,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 3,
+      "name": "华南",
+      "type": "REGION",
+      "sort": 3,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 4,
+      "name": "华中",
+      "type": "REGION",
+      "sort": 4,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 5,
+      "name": "西南",
+      "type": "REGION",
+      "sort": 5,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 6,
+      "name": "西北",
+      "type": "REGION",
+      "sort": 6,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 7,
+      "name": "自然风光",
+      "type": "SCENIC_TYPE",
+      "sort": 1,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 8,
+      "name": "历史古迹",
+      "type": "SCENIC_TYPE",
+      "sort": 2,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 9,
+      "name": "主题乐园",
+      "type": "SCENIC_TYPE",
+      "sort": 3,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 10,
+      "name": "城市休闲",
+      "type": "SCENIC_TYPE",
+      "sort": 4,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 11,
+      "name": "古镇乡村",
+      "type": "SCENIC_TYPE",
+      "sort": 5,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 16,
+      "name": "春",
+      "type": "SEASON",
+      "sort": 1,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 17,
+      "name": "夏",
+      "type": "SEASON",
+      "sort": 2,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 18,
+      "name": "秋",
+      "type": "SEASON",
+      "sort": 3,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 19,
+      "name": "冬",
+      "type": "SEASON",
+      "sort": 4,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 20,
+      "name": "四季皆宜",
+      "type": "SEASON",
+      "sort": 5,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    }
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "自然风光",
+      "sort": 1,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 2,
+      "name": "人文历史",
+      "sort": 2,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 3,
+      "name": "亲子游玩",
+      "sort": 3,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 4,
+      "name": "摄影打卡",
+      "sort": 4,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 5,
+      "name": "休闲度假",
+      "sort": 5,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 6,
+      "name": "美食探店",
+      "sort": 6,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 7,
+      "name": "徒步探险",
+      "sort": 7,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    },
+    {
+      "id": 8,
+      "name": "网红夜景",
+      "sort": 8,
+      "status": 1,
+      "createdAt": "2026-12-24 00:54:59"
+    }
+  ],
+  "scenics": [
+    {
+      "id": 2,
+      "name": "故宫博物院",
+      "categoryId": 8,
+      "categoryName": "历史古迹",
+      "region": "北京",
+      "summary": "明清两代皇家宫殿，世界现存规模最大、保存最完整的木质结构古建筑群，藏品逾186万件。",
+      "openTime": "8:30-17:00（周一闭馆，旺季延长）",
+      "ticketInfo": "旺季60元 / 淡季40元，需提前实名预约",
+      "traffic": "地铁1号线天安门东站步行约10分钟",
+      "tips": "需提前7天线上预约，建议预留3-4小时",
+      "coverImage": null,
+      "views": 1560,
+      "status": 1,
+      "tags": [
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "张家界国家森林公园",
+      "categoryId": 7,
+      "categoryName": "自然风光",
+      "region": "湖南张家界",
+      "summary": "中国第一个国家森林公园，石英砂岩峰林地貌，《阿凡达》取景灵感地。",
+      "openTime": "7:00-18:00",
+      "ticketInfo": "旺季228元（4天有效）",
+      "traffic": "张家界西站/汽车站乘专线约40分钟",
+      "tips": "景区较大建议3天，穿防滑鞋",
+      "coverImage": null,
+      "views": 1320,
+      "status": 1,
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 7,
+          "name": "徒步探险"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "西湖风景名胜区",
+      "categoryId": 7,
+      "categoryName": "自然风光",
+      "region": "浙江杭州",
+      "summary": "西湖三面环山、一面临城，以“苏堤春晓”“断桥残雪”等西湖十景闻名，是全国少有的免费开放的世界文化遗产景区。",
+      "openTime": "全天开放（部分小景点 8:00-17:30）",
+      "ticketInfo": "主景区免费，雷峰塔约40元，游船另计",
+      "traffic": "地铁1号线龙翔桥站步行可达；杭州东站乘地铁约25分钟",
+      "tips": "节假日人流大，建议清晨游览；春秋最佳",
+      "coverImage": null,
+      "views": 1280,
+      "status": 1,
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "黄山风景区",
+      "categoryId": 7,
+      "categoryName": "自然风光",
+      "region": "安徽黄山",
+      "summary": "以奇松、怪石、云海、温泉、冬雪“五绝”著称，世界文化与自然双遗产。",
+      "openTime": "6:30-17:30",
+      "ticketInfo": "旺季190元 / 淡季150元，索道另计",
+      "traffic": "黄山北站乘旅游专线约1小时",
+      "tips": "建议两日游看日出；山上气温低需带外套",
+      "coverImage": null,
+      "views": 1122,
+      "status": 1,
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 7,
+          "name": "徒步探险"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "九寨沟风景名胜区",
+      "categoryId": 7,
+      "categoryName": "自然风光",
+      "region": "四川阿坝",
+      "summary": "以翠海、叠瀑、彩林、雪峰、藏情“五绝”著称的高原湖泊群，被称为“人间仙境”。",
+      "openTime": "7:00-18:00（旺季）",
+      "ticketInfo": "旺季门票169元 + 观光车90元",
+      "traffic": "成都茶店子客运站乘班车约8小时；或飞九寨黄龙机场",
+      "tips": "海拔较高注意高原反应；秋季彩林最美",
+      "coverImage": null,
+      "views": 980,
+      "status": 1,
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 7,
+          "name": "徒步探险"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "三亚亚龙湾",
+      "categoryId": 10,
+      "categoryName": "城市休闲",
+      "region": "海南三亚",
+      "summary": "热带滨海度假胜地，海水清澈、沙滩细软，适合亲子与情侣度假。",
+      "openTime": "全天",
+      "ticketInfo": "沙滩免费，周边景点单独收费",
+      "traffic": "三亚凤凰机场打车约40分钟",
+      "tips": "夏季注意防晒防暑；避开台风季",
+      "coverImage": null,
+      "views": 920,
+      "status": 1,
+      "tags": [
+        {
+          "id": 3,
+          "name": "亲子游玩"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "鼓浪屿",
+      "categoryId": 10,
+      "categoryName": "城市休闲",
+      "region": "福建厦门",
+      "summary": "世界文化遗产，岛上中西合璧的历史建筑群与钢琴文化闻名，适合慢节奏漫步。",
+      "openTime": "全天（轮渡运营 7:00-21:00 左右）",
+      "ticketInfo": "上岛轮渡往返35元，部分景点单独收费",
+      "traffic": "厦门邮轮中心厦鼓码头乘轮渡约20分钟",
+      "tips": "需提前购轮渡票；岛内步行为主，穿舒适鞋",
+      "coverImage": null,
+      "views": 860,
+      "status": 1,
+      "tags": [
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        },
+        {
+          "id": 6,
+          "name": "美食探店"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "大理古城",
+      "categoryId": 11,
+      "categoryName": "古镇乡村",
+      "region": "云南大理",
+      "summary": "苍山洱海之间的千年古城，白族风情与慢生活兼得，环洱海骑行热门地。",
+      "openTime": "全天",
+      "ticketInfo": "古城免费，崇圣寺三塔等景点单独购票",
+      "traffic": "大理站乘公交/打车约30分钟",
+      "tips": "紫外线强注意防晒；环洱海建议租电动车",
+      "coverImage": null,
+      "views": 760,
+      "status": 1,
+      "tags": [
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        },
+        {
+          "id": 6,
+          "name": "美食探店"
+        }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "id": 8,
+      "title": "大理环洱海四日慢生活",
+      "coverImage": null,
+      "destination": "大理",
+      "scenicSpotId": 7,
+      "scenicSpotName": "大理古城",
+      "days": 4,
+      "season": "SPRING",
+      "budgetLevel": "COMFORT",
+      "budgetMin": 1500,
+      "budgetMax": 2500,
+      "travelType": "COUPLE",
+      "timeType": "LONG_HOLIDAY",
+      "summary": "四天三晚的大理慢生活：大理古城、环洱海骑行、喜洲古镇与双廊日落，白族风情与苍山洱海一步到位。",
+      "content": "<p>大理的魅力在于慢。这份路线把古城、洱海和周边古镇串起来，适合情侣和文艺青年。</p><h3>行程</h3><p>Day 1 大理古城；Day 2 环洱海西线骑行；</p><p>Day 3 喜洲古镇+双廊看日落；Day 4 自由活动后返程。</p><p>紫外线强，注意防晒；环洱海可租电动车。</p>",
+      "views": 542,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        },
+        {
+          "id": 6,
+          "name": "美食探店"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 27,
+          "guideId": 8,
+          "seq": 1,
+          "name": "大理古城",
+          "description": "千年古城，人民路与洋人街适合慢慢逛。",
+          "duration": "3小时",
+          "cost": 0,
+          "tips": "烤乳扇、鲜花饼值得尝",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 28,
+          "guideId": 8,
+          "seq": 2,
+          "name": "喜洲古镇",
+          "description": "白族民居建筑群与稻田风光。",
+          "duration": "2.5小时",
+          "cost": 30,
+          "tips": "尝尝喜洲破酥粑粑",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 29,
+          "guideId": 8,
+          "seq": 3,
+          "name": "双廊古镇",
+          "description": "洱海东岸的观景小镇，日落绝美。",
+          "duration": "2小时",
+          "cost": 0,
+          "tips": "日落前 1 小时到",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "张家界三日徒步探险路线",
+      "coverImage": null,
+      "destination": "张家界",
+      "scenicSpotId": 6,
+      "scenicSpotName": "张家界国家森林公园",
+      "days": 3,
+      "season": "AUTUMN",
+      "budgetLevel": "ECONOMY",
+      "budgetMin": 800,
+      "budgetMax": 1500,
+      "travelType": "FRIENDS",
+      "timeType": "LONG_HOLIDAY",
+      "summary": "三天两晚覆盖金鞭溪、袁家界、天子山的经典徒步路线，附门票与交通省钱攻略。",
+      "content": "<p>张家界国家森林公园是中国第一个国家森林公园，石英砂岩峰林地貌震撼人心。</p><h3>路线</h3><p><strong>Day 1</strong>：金鞭溪徒步 → 水绕四门</p><p><strong>Day 2</strong>：袁家界 → 天下第一桥 → 迷魂台</p><p><strong>Day 3</strong>：天子山 → 十里画廊</p><p>门票四天有效，建议穿防滑徒步鞋。</p>",
+      "views": 582,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 7,
+          "name": "徒步探险"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 23,
+          "guideId": 7,
+          "seq": 1,
+          "name": "金鞭溪",
+          "description": "全程约 7.5 公里的溪谷徒步路线。",
+          "duration": "3小时",
+          "cost": 0,
+          "tips": "溪边凉爽，适合夏天",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 24,
+          "guideId": 7,
+          "seq": 2,
+          "name": "袁家界",
+          "description": "《阿凡达》悬浮山取景灵感地。",
+          "duration": "3小时",
+          "cost": 0,
+          "tips": "张家界地貌精华",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 25,
+          "guideId": 7,
+          "seq": 3,
+          "name": "天子山",
+          "description": "视野开阔的峰林观景台。",
+          "duration": "2小时",
+          "cost": 0,
+          "tips": "可乘索道上下",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 26,
+          "guideId": 7,
+          "seq": 4,
+          "name": "十里画廊",
+          "description": "峰林与田园交织的风景线。",
+          "duration": "1.5小时",
+          "cost": 0,
+          "tips": "可乘小火车代步",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "三亚亲子度假五日慢享阳光沙滩",
+      "coverImage": null,
+      "destination": "三亚",
+      "scenicSpotId": 8,
+      "scenicSpotName": "三亚亚龙湾",
+      "days": 5,
+      "season": "WINTER",
+      "budgetLevel": "LUXURY",
+      "budgetMin": 4000,
+      "budgetMax": 8000,
+      "travelType": "FAMILY",
+      "timeType": "LONG_HOLIDAY",
+      "summary": "五天四晚的亲子度假方案：亚龙湾沙滩、亚特兰蒂斯水世界、热带天堂森林公园，节奏轻松，带娃也不累。",
+      "content": "<p>三亚适合冬天带娃避寒。选一家带儿童设施的海景酒店，行程不必排太满。</p><h3>行程</h3><p>Day 1 抵达亚龙湾休整；Day 2 沙滩+酒店亲子活动；</p><p>Day 3 亚特兰蒂斯水世界；Day 4 热带天堂森林公园；Day 5 返程。</p><p>注意防晒防暑，出发前关注台风预报。</p>",
+      "views": 622,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 3,
+          "name": "亲子游玩"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 20,
+          "guideId": 6,
+          "seq": 1,
+          "name": "亚龙湾沙滩",
+          "description": "沙质细腻、海水清澈的天然海湾。",
+          "duration": "3小时",
+          "cost": 0,
+          "tips": "海边注意防晒",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 21,
+          "guideId": 6,
+          "seq": 2,
+          "name": "亚特兰蒂斯水世界",
+          "description": "孩子超爱的水上乐园。",
+          "duration": "4小时",
+          "cost": 300,
+          "tips": "建议自带泳衣",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 22,
+          "guideId": 6,
+          "seq": 3,
+          "name": "热带天堂森林公园",
+          "description": "热带雨林步道与过江龙索桥。",
+          "duration": "3小时",
+          "cost": 130,
+          "tips": "穿运动鞋，备驱蚊液",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "黄山两日登顶看云海日出",
+      "coverImage": null,
+      "destination": "黄山",
+      "scenicSpotId": 5,
+      "scenicSpotName": "黄山风景区",
+      "days": 2,
+      "season": "SPRING",
+      "budgetLevel": "COMFORT",
+      "budgetMin": 1000,
+      "budgetMax": 1800,
+      "travelType": "FRIENDS",
+      "timeType": "WEEKEND",
+      "summary": "经典黄山两日线路：云谷索道上、光明顶住宿、次日看日出，再从前山迎客松方向下山。",
+      "content": "<p>黄山以奇松、怪石、云海、温泉、冬雪“五绝”闻名，是摄影爱好者的天堂。</p><h3>路线</h3><p><strong>Day 1</strong>：云谷索道 → 始信峰 → 西海大峡谷 → 光明顶看日落</p><p><strong>Day 2</strong>：光明顶日出 → 鳌鱼峰 → 迎客松 → 玉屏索道下山</p><p>山顶住宿紧张，建议提前预订。</p>",
+      "views": 693,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 7,
+          "name": "徒步探险"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 16,
+          "guideId": 5,
+          "seq": 1,
+          "name": "始信峰",
+          "description": "黄山松景荟萃之地。",
+          "duration": "1小时",
+          "cost": 0,
+          "tips": "索道上站步行可达",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 17,
+          "guideId": 5,
+          "seq": 2,
+          "name": "西海大峡谷",
+          "description": "黄山最精华的峡谷景观。",
+          "duration": "2小时",
+          "cost": 0,
+          "tips": "台阶多，穿防滑鞋",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 18,
+          "guideId": 5,
+          "seq": 3,
+          "name": "光明顶",
+          "description": "看日落与日出的绝佳位置。",
+          "duration": "2小时",
+          "cost": 0,
+          "tips": "山顶气温低，带厚外套",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 19,
+          "guideId": 5,
+          "seq": 4,
+          "name": "迎客松",
+          "description": "黄山的标志性景观。",
+          "duration": "1小时",
+          "cost": 0,
+          "tips": "下山前最后打卡点",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "厦门鼓浪屿周末文艺漫步",
+      "coverImage": null,
+      "destination": "厦门",
+      "scenicSpotId": 4,
+      "scenicSpotName": "鼓浪屿",
+      "days": 2,
+      "season": "ALL",
+      "budgetLevel": "COMFORT",
+      "budgetMin": 600,
+      "budgetMax": 1200,
+      "travelType": "COUPLE",
+      "timeType": "WEEKEND",
+      "summary": "两天一夜的鼓浪屿慢节奏路线：菽庄花园、日光岩、龙头路美食与老别墅街区，适合情侣和闺蜜周末出游。",
+      "content": "<p>鼓浪屿适合放慢脚步。岛上没有机动车，靠步行丈量老别墅与琴声。</p><h3>路线建议</h3><p>Day 1：轮渡上岛 → 龙头路 → 菽庄花园 → 港仔后海滨浴场</p><p>Day 2：日光岩 → 笔山路老别墅 → 返程</p><p>轮渡往返 35 元，需提前网上购票。</p>",
+      "views": 762,
+      "favoriteCount": 0,
+      "commentCount": 1,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        },
+        {
+          "id": 6,
+          "name": "美食探店"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 13,
+          "guideId": 4,
+          "seq": 1,
+          "name": "龙头路",
+          "description": "岛上最热闹的商业美食街。",
+          "duration": "2小时",
+          "cost": 100,
+          "tips": "沙茶面、土笋冻、叶氏麻糍",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 14,
+          "guideId": 4,
+          "seq": 2,
+          "name": "菽庄花园",
+          "description": "面朝大海的私家园林，藏海观潮。",
+          "duration": "1.5小时",
+          "cost": 30,
+          "tips": "园内钢琴博物馆值得一看",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 15,
+          "guideId": 4,
+          "seq": 3,
+          "name": "日光岩",
+          "description": "鼓浪屿最高点，俯瞰全岛与厦门湾。",
+          "duration": "1.5小时",
+          "cost": 50,
+          "tips": "清晨人少视野好",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "九寨沟秋季彩林徒步三日",
+      "coverImage": null,
+      "destination": "阿坝",
+      "scenicSpotId": 3,
+      "scenicSpotName": "九寨沟风景名胜区",
+      "days": 3,
+      "season": "AUTUMN",
+      "budgetLevel": "COMFORT",
+      "budgetMin": 1500,
+      "budgetMax": 2500,
+      "travelType": "FRIENDS",
+      "timeType": "LONG_HOLIDAY",
+      "summary": "秋天是九寨沟最美的季节。三天两晚的路线覆盖五花海、镜海、诺日朗瀑布与长海，附高原出行注意事项。",
+      "content": "<p>九寨沟以翠海、叠瀑、彩林、雪峰、藏情“五绝”著称，秋季彩林层次最丰富。</p><h3>三日安排</h3><p><strong>Day 1</strong>：抵达沟口，适应海拔，休整。</p><p><strong>Day 2</strong>：日则沟（五花海、镜海）→ 诺日朗瀑布。</p><p><strong>Day 3</strong>：则查洼沟（长海、五彩池）→ 返程。</p><p>高原地区注意防晒与保暖，避免剧烈运动。</p>",
+      "views": 842,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 7,
+          "name": "徒步探险"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 9,
+          "guideId": 3,
+          "seq": 1,
+          "name": "五花海",
+          "description": "九寨精华，湖水在阳光下呈现多种蓝绿色。",
+          "duration": "1.5小时",
+          "cost": 0,
+          "tips": "上午光线最好",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 10,
+          "guideId": 3,
+          "seq": 2,
+          "name": "诺日朗瀑布",
+          "description": "中国最宽的钙华瀑布之一。",
+          "duration": "1小时",
+          "cost": 0,
+          "tips": "水雾较大注意相机防水",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 11,
+          "guideId": 3,
+          "seq": 3,
+          "name": "长海",
+          "description": "九寨沟海拔最高、面积最大的海子。",
+          "duration": "1小时",
+          "cost": 0,
+          "tips": "风大注意保暖",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 12,
+          "guideId": 3,
+          "seq": 4,
+          "name": "五彩池",
+          "description": "小巧却色彩浓烈的钙华池。",
+          "duration": "0.5小时",
+          "cost": 0,
+          "tips": "从长海步行可达",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "北京故宫深度一日游攻略",
+      "coverImage": null,
+      "destination": "北京",
+      "scenicSpotId": 2,
+      "scenicSpotName": "故宫博物院",
+      "days": 1,
+      "season": "ALL",
+      "budgetLevel": "ECONOMY",
+      "budgetMin": 200,
+      "budgetMax": 500,
+      "travelType": "FAMILY",
+      "timeType": "ONE_DAY",
+      "summary": "一条不走回头路的故宫精华路线：午门入、神武门出，覆盖中轴线三大殿与珍宝馆，附预约与避峰提示。",
+      "content": "<p>故宫必须提前实名预约。推荐从午门进入，沿中轴线参观太和殿、中和殿、保和殿，再转东西六宫。</p><h3>路线</h3><p>午门 → 太和殿 → 中和殿 → 保和殿 → 乾清宫 → 珍宝馆 → 御花园 → 神武门</p><h3>提示</h3><ul><li>建议 8:30 开门即入，预留 3-4 小时</li><li>周一闭馆，节假日票源紧张</li></ul>",
+      "views": 962,
+      "favoriteCount": 0,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 2,
+          "name": "人文历史"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 5,
+          "guideId": 2,
+          "seq": 1,
+          "name": "午门",
+          "description": "故宫正门，也是参观入口。",
+          "duration": "0.5小时",
+          "cost": 60,
+          "tips": "门票旺季 60 元，需提前预约",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 6,
+          "guideId": 2,
+          "seq": 2,
+          "name": "太和殿",
+          "description": "紫禁城最宏伟的宫殿，感受皇家气派。",
+          "duration": "1小时",
+          "cost": 0,
+          "tips": "人流大，注意看管随身物品",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 7,
+          "guideId": 2,
+          "seq": 3,
+          "name": "珍宝馆",
+          "description": "展出清代宫廷珍宝，值得细看。",
+          "duration": "1小时",
+          "cost": 10,
+          "tips": "需另购门票",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 8,
+          "guideId": 2,
+          "seq": 4,
+          "name": "神武门",
+          "description": "故宫出口，可登景山公园俯瞰全景。",
+          "duration": "0.5小时",
+          "cost": 2,
+          "tips": "出宫后可去景山万春亭",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "杭州西湖两日慢游：春赏苏堤、夜游湖滨",
+      "coverImage": null,
+      "destination": "杭州",
+      "scenicSpotId": 1,
+      "scenicSpotName": "西湖风景名胜区",
+      "days": 2,
+      "season": "SPRING",
+      "budgetLevel": "COMFORT",
+      "budgetMin": 800,
+      "budgetMax": 1500,
+      "travelType": "COUPLE",
+      "timeType": "WEEKEND",
+      "summary": "周末两天用脚步丈量西湖：第一天苏堤—雷峰塔—河坊街，第二天灵隐寺—龙井村—湖滨步行街，节奏松弛，适合情侣与第一次来杭州的朋友。",
+      "content": "<p>西湖的美在于四季与晨昏。这份两天一夜的路线把经典十景与市井烟火结合起来，不赶路、不打卡式奔波。</p><h3>行程安排</h3><p><strong>Day 1</strong>：断桥残雪 → 白堤 → 苏堤春晓 → 雷峰塔 → 河坊街夜市</p><p><strong>Day 2</strong>：灵隐寺 → 龙井村 → 湖滨步行街</p><h3>花费参考</h3><p>人均 800-1500 元（不含往返大交通），住宿推荐湖滨或龙翔桥地铁站附近。</p>",
+      "views": 1283,
+      "favoriteCount": 1,
+      "commentCount": 0,
+      "status": "PUBLISHED",
+      "createdAt": "2026-12-24 00:55:17",
+      "updatedAt": "2026-12-24 00:55:17",
+      "authorId": 2,
+      "authorNickname": "旅行达人",
+      "author": {
+        "id": 2,
+        "nickname": "旅行达人",
+        "avatar": null
+      },
+      "tags": [
+        {
+          "id": 1,
+          "name": "自然风光"
+        },
+        {
+          "id": 4,
+          "name": "摄影打卡"
+        },
+        {
+          "id": 5,
+          "name": "休闲度假"
+        }
+      ],
+      "routeNodes": [
+        {
+          "id": 1,
+          "guideId": 1,
+          "seq": 1,
+          "name": "断桥残雪",
+          "description": "西湖十景之一，清晨人少适合拍照。",
+          "duration": "1小时",
+          "cost": 0,
+          "tips": "建议 7:30 前到达",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 2,
+          "guideId": 1,
+          "seq": 2,
+          "name": "苏堤春晓",
+          "description": "沿苏堤步行约 2.8 公里，春天桃红柳绿。",
+          "duration": "2小时",
+          "cost": 0,
+          "tips": "可租共享单车",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 3,
+          "guideId": 1,
+          "seq": 3,
+          "name": "雷峰塔",
+          "description": "登塔俯瞰西湖全景，傍晚可看夕阳。",
+          "duration": "1.5小时",
+          "cost": 40,
+          "tips": "旺季需提前预约",
+          "createdAt": "2026-12-24 00:55:17"
+        },
+        {
+          "id": 4,
+          "guideId": 1,
+          "seq": 4,
+          "name": "河坊街",
+          "description": "南宋御街旁的美食街，晚上很热闹。",
+          "duration": "2小时",
+          "cost": 80,
+          "tips": "尝一尝定胜糕和葱包桧",
+          "createdAt": "2026-12-24 00:55:17"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "guideId": 4,
+      "userId": 2,
+      "parentId": null,
+      "content": "写得很详细，周末正准备去，收藏了！",
+      "status": 1,
+      "createdAt": "2026-12-24 00:55:17",
+      "nickname": "旅行达人",
+      "avatar": null
+    }
+  ],
+  "favorites": [
+    {
+      "userId": 2,
+      "guideId": 1
+    }
+  ],
+  "reads": [
+    {
+      "userId": 2,
+      "guideId": 3,
+      "duration": 240,
+      "isFullRead": 1
+    }
+  ],
+  "nextIds": {
+    "user": 3,
+    "guide": 9,
+    "comment": 2,
+    "category": 21,
+    "tag": 9,
+    "scenic": 9,
+    "favorite": 2,
+    "read": 4
+  }
+}

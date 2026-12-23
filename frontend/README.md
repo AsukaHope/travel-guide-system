@@ -102,3 +102,14 @@ frontend/
 - **提示「无法连接服务器，请确认后端服务已启动」**：后端未启动或端口不一致。
 - **页面刷新后登录失效**：JWT 过期或后端重启导致密钥变化；重新登录即可。
 - **5173 端口被占用**：关闭占用端口的进程，或修改 `vite.config.js` 中的 `server.port` 后访问新端口。
+
+---
+
+## GitHub Pages 静态演示版（可选）
+
+构建前端静态演示版（内置模拟数据，不需要后端）：
+
+- PowerShell: `='true'; npm run build`
+- Bash: `VITE_DEMO=true npm run build`
+
+构建产物在 `dist/`，已发布到仓库的 `gh-pages` 分支：https://asukahope.github.io/travel-guide-system/
