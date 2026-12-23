@@ -23,6 +23,10 @@ public class RouteNode {
     private String tips;
     /** 节点配图 URL */
     private String imageUrl;
+    /** 行程第几天（1 开始） */
+    private Integer day;
+    /** 开始时间（HH:mm），如 07:30 */
+    private String startTime;
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime createdAt;
 }

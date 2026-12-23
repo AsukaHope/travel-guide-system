@@ -100,12 +100,12 @@
             <!-- 路线节点 -->
             <section v-if="routeNodes.length" class="detail-route tg-card">
               <h2 class="block-title">🧭 行程路线</h2>
-              <p class="block-sub">共 {{ routeNodes.length }} 站 · 跟着作者的脚步走一遍</p>
+              <p class="block-sub">共 {{ routeNodes.length }} 站 · 每天几点出发、停留多久一目了然</p>
               <el-timeline class="route-timeline">
                 <el-timeline-item
                   v-for="(node, index) in routeNodes"
                   :key="node.id ?? `${node.seq ?? index}-${node.name ?? 'node'}`"
-                  :timestamp="`第 ${node.seq ?? index + 1} 站`"
+                  :timestamp="timeLabel(node, index)"
                   placement="top"
                   :color="index === 0 ? '#0f8fe6' : '#8ed0f8'"
                 >
@@ -123,7 +123,7 @@
                       <div class="route-node-head">
                         <h3>{{ node.name || '未命名节点' }}</h3>
                         <div class="route-node-meta">
-                          <span v-if="node.duration" class="tg-chip">⏱️ {{ node.duration }}</span>
+                          <span v-if="node.duration" class="tg-chip">⏱️ 停留 {{ node.duration }}</span>
                           <span
                             v-if="node.cost !== null && node.cost !== undefined && node.cost !== ''"
                             class="tg-chip is-warm"
@@ -400,6 +400,15 @@ const guideImages = computed(() => {
   const imgs = guide.value && Array.isArray(guide.value.images) ? guide.value.images : []
   return imgs.filter(Boolean)
 })
+
+/** 行程节点的时间标签：第 1 天 07:30 · 第 1 站 */
+function timeLabel(node, index) {
+  const seq = node.seq ?? index + 1
+  const dayPart = node.day ? `第 ${node.day} 天 ` : ''
+  const timePart = node.startTime || ''
+  const prefix = `${dayPart}${timePart}`
+  return prefix ? `${prefix} · 第 ${seq} 站` : `第 ${seq} 站`
+}
 
 const sanitizedContent = computed(() => sanitizeHtml(guide.value && guide.value.content ? guide.value.content : ''))
 

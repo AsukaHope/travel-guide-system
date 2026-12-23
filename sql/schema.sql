@@ -175,6 +175,8 @@ CREATE TABLE route_node (
   cost        INT          DEFAULT NULL COMMENT '花费(元)',
   tips        VARCHAR(255) DEFAULT NULL COMMENT '小贴士',
   image_url   VARCHAR(255) DEFAULT NULL COMMENT '节点配图URL',
+  day         INT          DEFAULT NULL COMMENT '第几天（行程第几天）',
+  start_time  VARCHAR(10)  DEFAULT NULL COMMENT '开始时间（HH:mm）',
   created_at  DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
   PRIMARY KEY (id),
   KEY idx_node_guide (guide_id),

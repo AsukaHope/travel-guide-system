@@ -51,6 +51,92 @@ public class DataInitializer implements CommandLineRunner {
     private final CommentMapper commentMapper;
     private final PasswordEncoder passwordEncoder;
 
+    /**
+     * 行程时间节点：key = 攻略 slug-节点序号，value = { 第几天, 开始时间 HH:mm }
+     */
+    private static final Map<String, String[]> NODE_TIMES = Map.ofEntries(
+            Map.entry("xihu-1", new String[]{"1", "07:30"}),
+            Map.entry("xihu-2", new String[]{"1", "08:30"}),
+            Map.entry("xihu-3", new String[]{"1", "09:40"}),
+            Map.entry("xihu-4", new String[]{"1", "11:30"}),
+            Map.entry("xihu-5", new String[]{"1", "13:30"}),
+            Map.entry("xihu-6", new String[]{"1", "16:00"}),
+            Map.entry("xihu-7", new String[]{"1", "18:30"}),
+            Map.entry("xihu-8", new String[]{"2", "07:00"}),
+            Map.entry("xihu-9", new String[]{"2", "10:00"}),
+            Map.entry("xihu-10", new String[]{"2", "13:00"}),
+            Map.entry("xihu-11", new String[]{"2", "17:30"}),
+            Map.entry("xihu-12", new String[]{"2", "19:30"}),
+            Map.entry("gugong-1", new String[]{"1", "08:30"}),
+            Map.entry("gugong-2", new String[]{"1", "09:00"}),
+            Map.entry("gugong-3", new String[]{"1", "10:00"}),
+            Map.entry("gugong-4", new String[]{"1", "10:40"}),
+            Map.entry("gugong-5", new String[]{"1", "11:40"}),
+            Map.entry("gugong-6", new String[]{"1", "12:20"}),
+            Map.entry("gugong-7", new String[]{"1", "13:00"}),
+            Map.entry("gugong-8", new String[]{"1", "13:30"}),
+            Map.entry("gugong-9", new String[]{"1", "13:50"}),
+            Map.entry("gugong-10", new String[]{"1", "15:30"}),
+            Map.entry("jiuzhaigou-1", new String[]{"1", "15:00"}),
+            Map.entry("jiuzhaigou-2", new String[]{"2", "09:00"}),
+            Map.entry("jiuzhaigou-3", new String[]{"2", "10:30"}),
+            Map.entry("jiuzhaigou-4", new String[]{"2", "07:30"}),
+            Map.entry("jiuzhaigou-5", new String[]{"2", "12:00"}),
+            Map.entry("jiuzhaigou-6", new String[]{"2", "13:30"}),
+            Map.entry("jiuzhaigou-7", new String[]{"2", "14:40"}),
+            Map.entry("jiuzhaigou-8", new String[]{"3", "09:00"}),
+            Map.entry("jiuzhaigou-9", new String[]{"3", "11:00"}),
+            Map.entry("jiuzhaigou-10", new String[]{"3", "17:00"}),
+            Map.entry("gulangyu-1", new String[]{"1", "09:00"}),
+            Map.entry("gulangyu-2", new String[]{"1", "10:00"}),
+            Map.entry("gulangyu-3", new String[]{"1", "13:00"}),
+            Map.entry("gulangyu-4", new String[]{"1", "15:30"}),
+            Map.entry("gulangyu-5", new String[]{"2", "07:30"}),
+            Map.entry("gulangyu-6", new String[]{"2", "09:30"}),
+            Map.entry("gulangyu-7", new String[]{"2", "11:00"}),
+            Map.entry("gulangyu-8", new String[]{"2", "13:00"}),
+            Map.entry("gulangyu-9", new String[]{"2", "15:00"}),
+            Map.entry("huangshan-1", new String[]{"1", "07:00"}),
+            Map.entry("huangshan-2", new String[]{"1", "08:30"}),
+            Map.entry("huangshan-3", new String[]{"1", "10:00"}),
+            Map.entry("huangshan-4", new String[]{"1", "11:30"}),
+            Map.entry("huangshan-5", new String[]{"1", "16:30"}),
+            Map.entry("huangshan-6", new String[]{"1", "18:00"}),
+            Map.entry("huangshan-7", new String[]{"2", "05:00"}),
+            Map.entry("huangshan-8", new String[]{"2", "07:30"}),
+            Map.entry("huangshan-9", new String[]{"2", "09:30"}),
+            Map.entry("huangshan-10", new String[]{"2", "11:00"}),
+            Map.entry("sanya-1", new String[]{"1", "14:00"}),
+            Map.entry("sanya-2", new String[]{"2", "09:00"}),
+            Map.entry("sanya-3", new String[]{"2", "13:30"}),
+            Map.entry("sanya-4", new String[]{"2", "16:30"}),
+            Map.entry("sanya-5", new String[]{"3", "09:00"}),
+            Map.entry("sanya-6", new String[]{"3", "15:00"}),
+            Map.entry("sanya-7", new String[]{"4", "08:30"}),
+            Map.entry("sanya-8", new String[]{"5", "17:30"}),
+            Map.entry("sanya-9", new String[]{"5", "19:00"}),
+            Map.entry("sanya-10", new String[]{"5", "21:00"}),
+            Map.entry("zhangjiajie-1", new String[]{"1", "08:00"}),
+            Map.entry("zhangjiajie-2", new String[]{"1", "11:30"}),
+            Map.entry("zhangjiajie-3", new String[]{"1", "13:00"}),
+            Map.entry("zhangjiajie-4", new String[]{"2", "09:00"}),
+            Map.entry("zhangjiajie-5", new String[]{"2", "13:00"}),
+            Map.entry("zhangjiajie-6", new String[]{"3", "08:30"}),
+            Map.entry("zhangjiajie-7", new String[]{"3", "11:00"}),
+            Map.entry("zhangjiajie-8", new String[]{"3", "14:00"}),
+            Map.entry("zhangjiajie-9", new String[]{"3", "18:00"}),
+            Map.entry("dali-1", new String[]{"1", "15:00"}),
+            Map.entry("dali-2", new String[]{"2", "09:00"}),
+            Map.entry("dali-3", new String[]{"2", "11:00"}),
+            Map.entry("dali-4", new String[]{"2", "14:30"}),
+            Map.entry("dali-5", new String[]{"2", "16:30"}),
+            Map.entry("dali-6", new String[]{"3", "14:00"}),
+            Map.entry("dali-7", new String[]{"3", "09:30"}),
+            Map.entry("dali-8", new String[]{"4", "07:00"}),
+            Map.entry("dali-9", new String[]{"4", "09:00"}),
+            Map.entry("dali-10", new String[]{"4", "14:00"})
+    );
+
     @Override
     @Transactional
     public void run(String... args) {
@@ -497,6 +583,11 @@ public class DataInitializer implements CommandLineRunner {
         for (RouteNode node : nodes) {
             node.setGuideId(guide.getId());
             node.setImageUrl("/images/nodes/" + slug + "/" + node.getSeq() + ".jpg");
+            String[] timeInfo = NODE_TIMES.get(slug + "-" + node.getSeq());
+            if (timeInfo != null) {
+                node.setDay(Integer.parseInt(timeInfo[0]));
+                node.setStartTime(timeInfo[1]);
+            }
             routeNodeMapper.insert(node);
         }
         // 攻略相册：取前 6 个节点的配图
