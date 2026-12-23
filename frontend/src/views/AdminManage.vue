@@ -688,13 +688,13 @@ onMounted(() => {
 
 .admin-table {
   overflow: hidden;
-  border: 1px solid rgba(22, 160, 133, 0.08);
+  border: 1px solid rgba(15, 143, 230, 0.08);
   border-radius: 14px;
 }
 
 .admin-table :deep(.el-table) {
-  --el-table-border-color: rgba(22, 160, 133, 0.08);
-  --el-table-header-bg-color: #f7fbfa;
+  --el-table-border-color: rgba(15, 143, 230, 0.08);
+  --el-table-header-bg-color: #f7fcff;
   --el-table-header-text-color: var(--tg-text-secondary);
   font-size: 13px;
 }
@@ -729,7 +729,7 @@ onMounted(() => {
   font-size: 11px;
   font-weight: 600;
   line-height: 1.6;
-  color: #c25a1f;
+  color: #c02a3a;
   background: var(--tg-accent-soft);
 }
 
@@ -767,7 +767,7 @@ onMounted(() => {
   font-size: 12px;
   font-weight: 700;
   color: #ffffff;
-  background: linear-gradient(135deg, #16a085, #6bd3c1);
+  background: linear-gradient(135deg, #0f8fe6, #5fb9f3);
 }
 
 .user-name-text {

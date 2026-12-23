@@ -66,7 +66,7 @@
                 <CoverImage
                   :image="guide.coverImage || ''"
                   :alt="guide.title || '攻略封面'"
-                  :seed="guide.title || guide.destination || '旅迹'"
+                  :seed="guide.title || guide.destination || '任意门'"
                 />
               </div>
             </div>
@@ -88,7 +88,7 @@
                   :key="node.id ?? `${node.seq ?? index}-${node.name ?? 'node'}`"
                   :timestamp="`第 ${node.seq ?? index + 1} 站`"
                   placement="top"
-                  :color="index === 0 ? '#16a085' : '#8bd0c2'"
+                  :color="index === 0 ? '#0f8fe6' : '#8ed0f8'"
                 >
                   <div class="route-node">
                     <div class="route-node-head">
@@ -487,7 +487,7 @@ async function loadDetail() {
     if (seq !== detailRequestSeq) return
     if (!data) throw new Error('未找到这篇攻略')
     guide.value = data
-    document.title = `${data.title || '攻略详情'} · 旅迹`
+    document.title = `${data.title || '攻略详情'} · 任意门`
     loading.value = false
     startReadTracking(data.id !== undefined && data.id !== null ? data.id : id)
     loadComments(1)
@@ -789,15 +789,15 @@ watch(
   font-weight: 600;
   line-height: 1.8;
   color: #ffffff;
-  background: #f0a020;
+  background: #ffb020;
 }
 
 .status-pill.is-published {
-  background: #16a085;
+  background: #0f8fe6;
 }
 
 .status-pill.is-rejected {
-  background: #e05252;
+  background: #e63946;
 }
 
 .detail-title {
@@ -823,14 +823,14 @@ watch(
   align-items: center;
   gap: 10px 12px;
   padding-top: 16px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.16);
+  border-top: 1px dashed rgba(15, 143, 230, 0.16);
 }
 
 .author-avatar {
   flex-shrink: 0;
   font-weight: 700;
   color: #ffffff;
-  background: linear-gradient(135deg, #16a085, #5fcaba);
+  background: linear-gradient(135deg, #0f8fe6, #5fb9f3);
 }
 
 .author-info {
@@ -934,7 +934,7 @@ watch(
 }
 
 .route-timeline :deep(.el-timeline-item__tail) {
-  border-left-color: #d3ece6;
+  border-left-color: #cfe8fb;
 }
 
 .route-node {
@@ -977,13 +977,13 @@ watch(
   font-size: 13px;
   line-height: 1.7;
   color: #8a5a2b;
-  background: #fff8ef;
+  background: #fff9ee;
 }
 
 .route-tips span {
   margin-right: 6px;
   font-weight: 700;
-  color: #d97a2b;
+  color: #d99a1f;
 }
 
 /* ------------------------------- 标签 ------------------------------- */
@@ -1079,8 +1079,8 @@ watch(
 
 .side-note {
   padding: 16px 18px;
-  background: linear-gradient(135deg, #eefaf6, #fff8f1);
-  border: 1px dashed rgba(22, 160, 133, 0.25);
+  background: linear-gradient(135deg, #e8f6ff, #fff9ee);
+  border: 1px dashed rgba(15, 143, 230, 0.25);
 }
 
 .side-note p {
@@ -1112,9 +1112,9 @@ watch(
 .comment-form {
   margin-bottom: 18px;
   padding: 14px;
-  border: 1px solid rgba(22, 160, 133, 0.08);
+  border: 1px solid rgba(15, 143, 230, 0.08);
   border-radius: 14px;
-  background: #f7fbfa;
+  background: #f7fcff;
 }
 
 .reply-banner {
@@ -1156,7 +1156,7 @@ watch(
   border-radius: 12px;
   font-size: 14px;
   color: var(--tg-text-secondary);
-  background: #f7fbfa;
+  background: #f7fcff;
 }
 
 .comment-list-wrap {
@@ -1170,7 +1170,7 @@ watch(
 }
 
 .comment-item + .comment-item {
-  border-top: 1px solid rgba(22, 160, 133, 0.08);
+  border-top: 1px solid rgba(15, 143, 230, 0.08);
 }
 
 .comment-item.is-reply {
@@ -1180,7 +1180,7 @@ watch(
 .comment-item.is-reply + .comment-item.is-reply {
   margin-top: 10px;
   padding-top: 10px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.12);
+  border-top: 1px dashed rgba(15, 143, 230, 0.12);
 }
 
 .comment-avatar {
@@ -1188,7 +1188,7 @@ watch(
   font-size: 14px;
   font-weight: 700;
   color: #ffffff;
-  background: linear-gradient(135deg, #16a085, #6bd3c1);
+  background: linear-gradient(135deg, #0f8fe6, #5fb9f3);
 }
 
 .comment-item.is-reply .comment-avatar {
@@ -1243,7 +1243,7 @@ watch(
   margin-top: 10px;
   padding: 4px 14px;
   border-radius: 12px;
-  background: #f7fbfa;
+  background: #f7fcff;
 }
 
 .comments-pagination {

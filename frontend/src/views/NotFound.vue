@@ -2,16 +2,16 @@
   <div class="not-found-page">
     <div class="nf-card">
       <div class="nf-art" aria-hidden="true">
-        <span class="nf-compass">🧭</span>
+        <span class="nf-compass">🚪</span>
         <span class="nf-404">404</span>
       </div>
-      <h1>哎呀，这条旅途走丢了</h1>
+      <h1>哎呀，这扇任意门打不开啦</h1>
       <p>你访问的页面不存在，或者已经被移到别的地方。不如换条路，继续探索吧。</p>
       <div class="nf-actions">
         <el-button type="primary" round size="large" @click="router.push('/')">返回首页</el-button>
         <el-button round size="large" @click="router.push('/guides')">看看攻略</el-button>
       </div>
-      <router-link to="/" class="nf-brand">🧭 旅迹 · 旅游攻略系统</router-link>
+      <router-link to="/" class="nf-brand">🚪 任意门 · 旅游攻略系统</router-link>
     </div>
   </div>
 </template>
@@ -30,9 +30,9 @@ const router = useRouter()
   min-height: 100vh;
   padding: 30px 16px;
   background:
-    radial-gradient(circle at 15% 12%, rgba(26, 188, 156, 0.2), transparent 40%),
-    radial-gradient(circle at 86% 88%, rgba(255, 138, 76, 0.16), transparent 42%),
-    #f1f8f6;
+    radial-gradient(circle at 15% 12%, rgba(56, 182, 255, 0.2), transparent 40%),
+    radial-gradient(circle at 86% 88%, rgba(230, 57, 70, 0.16), transparent 42%),
+    #eef8ff;
 }
 
 .nf-card {
@@ -41,8 +41,9 @@ const router = useRouter()
   padding: 44px 34px 34px;
   text-align: center;
   background: #ffffff;
+  border: 2px solid rgba(15, 143, 230, 0.18);
   border-radius: 26px;
-  box-shadow: 0 28px 70px rgba(13, 82, 72, 0.14);
+  box-shadow: 0 28px 70px rgba(13, 82, 130, 0.14);
 }
 
 .nf-art {
@@ -71,7 +72,7 @@ const router = useRouter()
   line-height: 1;
   letter-spacing: 2px;
   color: transparent;
-  background: linear-gradient(135deg, #0f8b7d, #4ac7b5);
+  background: linear-gradient(135deg, #0a6fc4, #4ec3ff);
   -webkit-background-clip: text;
   background-clip: text;
 }

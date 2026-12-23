@@ -146,8 +146,8 @@ router.beforeEach((to) => {
 })
 
 router.afterEach((to) => {
-  const baseTitle = '旅迹 · 旅游攻略系统'
-  document.title = to.meta && to.meta.title ? `${to.meta.title} · 旅迹` : baseTitle
+  const baseTitle = '任意门 · 旅游攻略系统'
+  document.title = to.meta && to.meta.title ? `${to.meta.title} · 任意门` : baseTitle
 })
 
 export default router

@@ -4,7 +4,7 @@
       <section class="tg-page-banner">
         <div>
           <p class="banner-eyebrow">👤 个人中心</p>
-          <h1>管理你的旅迹名片</h1>
+          <h1>管理你的旅行名片</h1>
           <p class="banner-desc">完善个人资料，让其他旅行者更了解你。</p>
         </div>
         <div class="profile-quick-links">
@@ -26,7 +26,7 @@
               {{ avatarInitial }}
             </el-avatar>
             <h2 class="profile-name">{{ form.nickname || userStore.nickname }}</h2>
-            <p class="profile-username">@{{ userStore.user?.username || '旅迹用户' }}</p>
+            <p class="profile-username">@{{ userStore.user?.username || '任意门用户' }}</p>
             <el-tag :type="userStore.isAdmin ? 'warning' : 'success'" effect="plain" round>
               {{ roleLabel(userStore.user?.role, '旅行者') }}
             </el-tag>
@@ -179,7 +179,7 @@ const passwordForm = reactive({
   confirmPassword: ''
 })
 
-const avatarGradient = computed(() => avatarBackground(userStore.user?.username || form.nickname || '旅迹'))
+const avatarGradient = computed(() => avatarBackground(userStore.user?.username || form.nickname || '任意门'))
 const avatarInitial = computed(() => (form.nickname || userStore.nickname || '旅').trim().slice(0, 1).toUpperCase())
 
 function fillForm(user) {
@@ -335,7 +335,7 @@ onMounted(async () => {
   margin: 0 -22px;
   background:
     radial-gradient(circle at 80% 20%, rgba(255, 224, 138, 0.45), transparent 42%),
-    linear-gradient(120deg, #0f8d7f, #2bb99f 55%, #64cdbd);
+    linear-gradient(120deg, #0a6fc4, #2f9fe8 55%, #58c7ff);
 }
 
 .profile-avatar {
@@ -345,7 +345,7 @@ onMounted(async () => {
   font-size: 30px;
   font-weight: 800;
   color: #ffffff;
-  box-shadow: 0 10px 22px rgba(15, 100, 88, 0.18);
+  box-shadow: 0 10px 22px rgba(15, 100, 160, 0.18);
 }
 
 .profile-name {
@@ -365,7 +365,7 @@ onMounted(async () => {
 .profile-divider {
   height: 1px;
   margin: 20px 0 14px;
-  background: rgba(22, 160, 133, 0.12);
+  background: rgba(15, 143, 230, 0.12);
 }
 
 .profile-tips {
@@ -397,13 +397,13 @@ onMounted(async () => {
 
 .profile-card {
   margin-bottom: 22px;
-  border: 1px solid rgba(22, 160, 133, 0.1);
+  border: 1px solid rgba(15, 143, 230, 0.1);
   border-radius: 16px;
 }
 
 .profile-card :deep(.el-card__header) {
   padding: 16px 22px;
-  border-bottom: 1px dashed rgba(22, 160, 133, 0.15);
+  border-bottom: 1px dashed rgba(15, 143, 230, 0.15);
 }
 
 .profile-card :deep(.el-card__body) {

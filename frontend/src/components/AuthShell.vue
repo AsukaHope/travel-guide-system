@@ -2,17 +2,17 @@
   <div class="auth-page">
     <div class="auth-card">
       <aside class="auth-aside">
-        <router-link to="/" class="auth-brand" aria-label="返回旅迹首页">
-          <span class="auth-brand-mark">🧭</span>
-          <span>旅迹</span>
+        <router-link to="/" class="auth-brand" aria-label="返回任意门首页">
+          <span class="auth-brand-mark">🚪</span>
+          <span>任意门</span>
         </router-link>
 
         <div class="auth-art" aria-hidden="true">
           <span class="art-pin pin-1">🏔️</span>
           <span class="art-pin pin-2">🏝️</span>
           <span class="art-pin pin-3">🎒</span>
-          <span class="art-pin pin-4">🗺️</span>
-          <span class="art-globe">🌍</span>
+          <span class="art-pin pin-4">🔔</span>
+          <DoraMascot class="art-dora" />
         </div>
 
         <div class="auth-aside-text">
@@ -25,7 +25,7 @@
           </ul>
         </div>
 
-        <div class="auth-aside-foot">旅迹 · 旅游攻略系统</div>
+        <div class="auth-aside-foot">任意门 · 旅游攻略系统</div>
       </aside>
 
       <section class="auth-main">
@@ -38,16 +38,18 @@
         <slot />
       </section>
     </div>
-    <p class="auth-copyright">© {{ year }} 旅迹 · 记录旅途，分享攻略</p>
+    <p class="auth-copyright">© {{ year }} 任意门 · 记录旅途，分享攻略</p>
   </div>
 </template>
 
 <script setup>
+import DoraMascot from '@/components/DoraMascot.vue'
+
 defineProps({
   title: { type: String, default: '你好，旅行者' },
   subtitle: { type: String, default: '' },
-  asideTitle: { type: String, default: '去看更大的世界' },
-  asideText: { type: String, default: '把沿途的风景写成攻略，让每一次出发都有迹可循。' }
+  asideTitle: { type: String, default: '推开任意门，去看看世界' },
+  asideText: { type: String, default: '从口袋掏出勇气，推开任意门，把沿途的风景写成攻略。' }
 })
 
 const year = new Date().getFullYear()
@@ -62,9 +64,9 @@ const year = new Date().getFullYear()
   min-height: 100vh;
   padding: 32px 16px 20px;
   background:
-    radial-gradient(circle at 12% 8%, rgba(26, 188, 156, 0.18), transparent 40%),
-    radial-gradient(circle at 88% 90%, rgba(255, 138, 76, 0.14), transparent 42%),
-    #f1f8f6;
+    radial-gradient(circle at 12% 8%, rgba(56, 182, 255, 0.18), transparent 40%),
+    radial-gradient(circle at 88% 90%, rgba(230, 57, 70, 0.14), transparent 42%),
+    #eef8ff;
 }
 
 .auth-card {
@@ -75,7 +77,7 @@ const year = new Date().getFullYear()
   overflow: hidden;
   background: #ffffff;
   border-radius: 26px;
-  box-shadow: 0 28px 70px rgba(13, 82, 72, 0.16);
+  box-shadow: 0 28px 70px rgba(13, 82, 130, 0.16);
 }
 
 .auth-aside {
@@ -86,7 +88,7 @@ const year = new Date().getFullYear()
   padding: 40px 36px;
   overflow: hidden;
   color: #ffffff;
-  background: linear-gradient(150deg, #0b8073 0%, #129d8b 45%, #2fc3ae 100%);
+  background: linear-gradient(150deg, #0a6fc4 0%, #1b9df0 45%, #58c7ff 100%);
 }
 
 .auth-aside::before {
@@ -142,15 +144,13 @@ const year = new Date().getFullYear()
   margin: 26px 0 8px;
 }
 
-.art-globe {
+.art-dora {
   position: absolute;
-  top: 26%;
+  top: 20%;
   left: 0;
   right: 0;
-  width: fit-content;
+  width: 136px;
   margin: 0 auto;
-  font-size: 108px;
-  line-height: 1;
   filter: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.22));
   animation: tg-float 5.5s ease-in-out infinite;
 }

@@ -154,12 +154,12 @@ onMounted(() => loadGuides(1))
   align-items: flex-start;
   gap: 8px;
   padding: 11px 16px;
-  border: 1px dashed rgba(22, 160, 133, 0.24);
+  border: 1px dashed rgba(15, 143, 230, 0.24);
   border-radius: 12px;
   font-size: 13px;
   line-height: 1.7;
   color: var(--tg-text-secondary);
-  background: #f7fbfa;
+  background: #f7fcff;
 }
 
 .empty-wrap {

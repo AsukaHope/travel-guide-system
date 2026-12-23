@@ -36,7 +36,7 @@ function isActive(item) {
   margin-bottom: 20px;
   padding: 8px;
   background: #ffffff;
-  border: 1px solid rgba(22, 160, 133, 0.08);
+  border: 1px solid rgba(15, 143, 230, 0.08);
   border-radius: 14px;
   box-shadow: var(--tg-shadow);
 }
@@ -61,8 +61,8 @@ function isActive(item) {
 .admin-nav-link.is-active {
   font-weight: 700;
   color: #ffffff;
-  background: linear-gradient(135deg, #16a085, #2bb99f);
-  box-shadow: 0 6px 14px rgba(22, 160, 133, 0.25);
+  background: linear-gradient(135deg, #0f8fe6, #2f9fe8);
+  box-shadow: 0 6px 14px rgba(15, 143, 230, 0.25);
 }
 
 @media (max-width: 640px) {

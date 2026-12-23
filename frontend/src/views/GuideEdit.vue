@@ -99,7 +99,7 @@
                 <CoverImage
                   :image="form.coverImage"
                   :alt="form.title || '封面预览'"
-                  :seed="form.title || form.destination || '旅迹'"
+                  :seed="form.title || form.destination || '任意门'"
                 />
                 <span class="cover-preview-tag">封面预览</span>
               </div>
@@ -737,13 +737,13 @@ onMounted(async () => {
 
 .edit-card {
   margin-bottom: 18px;
-  border: 1px solid rgba(22, 160, 133, 0.1);
+  border: 1px solid rgba(15, 143, 230, 0.1);
   border-radius: 16px;
 }
 
 .edit-card :deep(.el-card__header) {
   padding: 15px 22px;
-  border-bottom: 1px dashed rgba(22, 160, 133, 0.15);
+  border-bottom: 1px dashed rgba(15, 143, 230, 0.15);
 }
 
 .edit-card :deep(.el-card__body) {
@@ -789,9 +789,9 @@ onMounted(async () => {
   aspect-ratio: 16 / 9;
   margin-top: 10px;
   overflow: hidden;
-  border: 1px solid rgba(22, 160, 133, 0.08);
+  border: 1px solid rgba(15, 143, 230, 0.08);
   border-radius: 12px;
-  background: #eaf6f3;
+  background: #e6f4ff;
 }
 
 .cover-preview :deep(.cover-media) {
@@ -808,7 +808,7 @@ onMounted(async () => {
   border-radius: 999px;
   font-size: 11px;
   color: #ffffff;
-  background: rgba(15, 40, 36, 0.55);
+  background: rgba(16, 40, 66, 0.55);
   backdrop-filter: blur(4px);
 }
 
@@ -864,9 +864,9 @@ onMounted(async () => {
 .node-card {
   margin-bottom: 14px;
   padding: 14px 16px 0;
-  border: 1px solid rgba(22, 160, 133, 0.14);
+  border: 1px solid rgba(15, 143, 230, 0.14);
   border-radius: 14px;
-  background: #fbfefd;
+  background: #fbfeff;
 }
 
 .node-head {

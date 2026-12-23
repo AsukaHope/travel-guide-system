@@ -25,7 +25,7 @@ const props = defineProps({
 
 const failed = ref(false)
 const imageSrc = computed(() => (props.image || '').trim())
-const seedText = computed(() => props.seed || props.alt || '旅迹')
+const seedText = computed(() => props.seed || props.alt || '任意门')
 const gradient = computed(() => placeholderGradient(seedText.value))
 const emoji = computed(() => placeholderEmoji(seedText.value))
 

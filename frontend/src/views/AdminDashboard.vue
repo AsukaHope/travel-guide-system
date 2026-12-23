@@ -7,7 +7,7 @@
         <div>
           <p class="banner-eyebrow">🛠️ 管理后台</p>
           <h1>数据概览</h1>
-          <p class="banner-desc">你好，{{ userStore.nickname }}。这里是旅迹社区的运营概况。</p>
+          <p class="banner-desc">你好，{{ userStore.nickname }}。这里是任意门社区的运营概况。</p>
         </div>
         <el-button round :loading="loading" @click="loadStats">🔄 刷新数据</el-button>
       </section>
@@ -96,21 +96,21 @@ const STAT_META = [
     label: '注册用户',
     icon: '👥',
     desc: '社区的旅行者总数',
-    bg: 'linear-gradient(135deg, #e6f7f3, #c9efe7)'
+    bg: 'linear-gradient(135deg, #d9efff, #cdeaff)'
   },
   {
     key: 'guideCount',
     label: '攻略总数',
     icon: '📚',
     desc: '包含全部审核状态',
-    bg: 'linear-gradient(135deg, #eaf4ff, #d5e8ff)'
+    bg: 'linear-gradient(135deg, #e6f4ff, #cfe7ff)'
   },
   {
     key: 'pendingCount',
     label: '待审核攻略',
     icon: '⏳',
     desc: '等待管理员处理',
-    bg: 'linear-gradient(135deg, #fff2df, #ffe0bd)',
+    bg: 'linear-gradient(135deg, #fff3d6, #ffe69a)',
     highlight: true,
     to: '/admin/audit',
     linkText: '去审核'
@@ -120,21 +120,21 @@ const STAT_META = [
     label: '已发布攻略',
     icon: '✅',
     desc: '审核通过并公开展示',
-    bg: 'linear-gradient(135deg, #e8f8ee, #cdeedb)'
+    bg: 'linear-gradient(135deg, #e2f5ff, #c7e9ff)'
   },
   {
     key: 'commentCount',
     label: '评论总数',
     icon: '💬',
     desc: '旅行者的交流互动',
-    bg: 'linear-gradient(135deg, #fff0f3, #ffdce5)'
+    bg: 'linear-gradient(135deg, #ffe9ec, #ffd9de)'
   },
   {
     key: 'scenicCount',
     label: '景区总数',
     icon: '🏞️',
     desc: '已录入的景区信息',
-    bg: 'linear-gradient(135deg, #f3efff, #e3d9ff)'
+    bg: 'linear-gradient(135deg, #e8f0ff, #d6e4ff)'
   }
 ]
 
@@ -163,7 +163,7 @@ const quickEntries = [
   },
   {
     title: '浏览前台',
-    desc: '回到旅迹首页，看看社区的最新内容与推荐。',
+    desc: '回到任意门首页，看看社区的最新内容与推荐。',
     icon: '🏠',
     to: '/',
     action: '回到首页'
@@ -216,12 +216,12 @@ onMounted(loadStats)
 
 .stat-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 30px rgba(17, 94, 84, 0.12);
+  box-shadow: 0 14px 30px rgba(10, 70, 125, 0.12);
 }
 
 .stat-card.is-highlight {
-  border-color: rgba(255, 138, 76, 0.35);
-  background: linear-gradient(135deg, #fffaf4, #ffffff 72%);
+  border-color: rgba(230, 57, 70, 0.35);
+  background: linear-gradient(135deg, #f7fcff, #ffffff 72%);
 }
 
 .stat-icon {
@@ -267,7 +267,7 @@ onMounted(loadStats)
   bottom: 12px;
   font-size: 12px;
   font-weight: 600;
-  color: #d97a2b;
+  color: #d99a1f;
 }
 
 .stat-link:hover {
@@ -316,7 +316,7 @@ onMounted(loadStats)
 
 .quick-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 30px rgba(17, 94, 84, 0.12);
+  box-shadow: 0 14px 30px rgba(10, 70, 125, 0.12);
 }
 
 .quick-top {
@@ -341,7 +341,7 @@ onMounted(loadStats)
   border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
-  color: #c25a1f;
+  color: #c02a3a;
   background: var(--tg-accent-soft);
 }
 

@@ -2,7 +2,7 @@
   "name": "travel-guide-frontend",
   "version": "1.0.0",
   "private": true,
-  "description": "旅迹 · 旅游攻略系统前端（Vue 3 + Vite 5 + Element Plus）",
+  "description": "任意门 · 旅游攻略系统前端（Vue 3 + Vite 5 + Element Plus）",
   "type": "module",
   "scripts": {
     "dev": "vite",

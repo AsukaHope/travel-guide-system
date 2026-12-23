@@ -64,7 +64,7 @@ defineProps({
 }
 
 .shimmer {
-  background: linear-gradient(90deg, #eef5f3 25%, #f8fcfb 37%, #eef5f3 63%);
+  background: linear-gradient(90deg, #eef6fd 25%, #f8fcfb 37%, #eef6fd 63%);
   background-size: 400% 100%;
   animation: tg-shimmer 1.4s ease infinite;
 }

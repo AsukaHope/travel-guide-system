@@ -1,9 +1,9 @@
 <template>
   <AuthShell
     title="欢迎回来"
-    subtitle="登录旅迹，继续发现旅途中的灵感"
-    aside-title="去看更大的世界"
-    aside-text="把沿途的风景写成攻略，让每一次出发都有迹可循。"
+    subtitle="登录任意门，继续发现旅途中的灵感"
+    aside-title="推开任意门，去看看世界"
+    aside-text="从口袋掏出勇气，推开任意门，把沿途的风景写成攻略。"
   >
     <el-form
       ref="formRef"
@@ -169,12 +169,12 @@ async function handleSubmit() {
 .auth-hint {
   margin-top: 22px;
   padding: 12px 14px;
-  border: 1px dashed rgba(22, 160, 133, 0.3);
+  border: 1px dashed rgba(15, 143, 230, 0.3);
   border-radius: 12px;
   font-size: 12px;
   line-height: 1.9;
   color: var(--tg-text-secondary);
-  background: #f4faf8;
+  background: #f4fbff;
 }
 
 .demo-row {
@@ -186,7 +186,7 @@ async function handleSubmit() {
 
 .demo-chip {
   padding: 4px 10px;
-  border: 1px solid rgba(22, 160, 133, 0.25);
+  border: 1px solid rgba(15, 143, 230, 0.25);
   border-radius: 8px;
   font-size: 12px;
   color: var(--tg-primary);

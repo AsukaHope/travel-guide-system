@@ -55,7 +55,7 @@ const openTime = computed(() => (props.scenic.openTime || '').trim())
 
 .scenic-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(17, 94, 84, 0.13);
+  box-shadow: 0 16px 36px rgba(10, 70, 125, 0.13);
 }
 
 .scenic-link {
@@ -70,7 +70,7 @@ const openTime = computed(() => (props.scenic.openTime || '').trim())
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #eaf6f3;
+  background: #e6f4ff;
 }
 
 .scenic-cover :deep(.cover-media) {
@@ -104,7 +104,7 @@ const openTime = computed(() => (props.scenic.openTime || '').trim())
   color: #ffffff;
   text-overflow: ellipsis;
   white-space: nowrap;
-  background: rgba(15, 40, 36, 0.58);
+  background: rgba(16, 40, 66, 0.58);
   backdrop-filter: blur(6px);
 }
 
@@ -169,7 +169,7 @@ const openTime = computed(() => (props.scenic.openTime || '').trim())
   gap: 10px;
   margin-top: auto;
   padding-top: 12px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.14);
+  border-top: 1px dashed rgba(15, 143, 230, 0.14);
   font-size: 12px;
   color: var(--tg-text-muted);
 }

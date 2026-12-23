@@ -412,7 +412,7 @@ onMounted(loadTaxonomy)
   gap: 12px 20px;
   margin-top: 16px;
   padding-top: 16px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.16);
+  border-top: 1px dashed rgba(15, 143, 230, 0.16);
 }
 
 .filter-item {
@@ -443,8 +443,8 @@ onMounted(loadTaxonomy)
   border-radius: 10px;
   font-size: 13px;
   color: #8a5a2b;
-  background: #fff7ee;
-  border: 1px dashed rgba(255, 138, 76, 0.28);
+  background: #fff7e0;
+  border: 1px dashed rgba(230, 57, 70, 0.28);
 }
 
 .empty-wrap {

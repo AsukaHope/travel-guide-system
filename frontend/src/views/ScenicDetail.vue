@@ -119,7 +119,7 @@ const infoCards = computed(() => {
       label: '开放时间',
       icon: '🕒',
       value: String(s.openTime || '').trim(),
-      bg: 'linear-gradient(135deg, #e7f7f3, #ccf0e7)'
+      bg: 'linear-gradient(135deg, #dff2ff, #c7e9ff)'
     },
     {
       key: 'ticketInfo',
@@ -133,14 +133,14 @@ const infoCards = computed(() => {
       label: '交通方式',
       icon: '🚌',
       value: String(s.traffic || '').trim(),
-      bg: 'linear-gradient(135deg, #eaf4ff, #d7e9ff)'
+      bg: 'linear-gradient(135deg, #e6f4ff, #d0e6ff)'
     },
     {
       key: 'tips',
       label: '游玩注意事项',
       icon: '💡',
       value: String(s.tips || '').trim(),
-      bg: 'linear-gradient(135deg, #fff0f3, #ffe0e7)'
+      bg: 'linear-gradient(135deg, #ffe9ec, #ffdbe0)'
     }
   ]
 })
@@ -170,7 +170,7 @@ async function loadScenic() {
     if (seq !== detailRequestSeq) return
     if (!data) throw new Error('未找到该景区')
     scenic.value = data
-    document.title = `${data.name || '景区详情'} · 旅迹`
+    document.title = `${data.name || '景区详情'} · 任意门`
     loadRelated(id, seq)
   } catch (e) {
     if (seq !== detailRequestSeq) return
@@ -220,7 +220,7 @@ watch(
   position: relative;
   min-height: 360px;
   overflow: hidden;
-  background: #eaf6f3;
+  background: #e6f4ff;
 }
 
 .scenic-cover :deep(.cover-media) {

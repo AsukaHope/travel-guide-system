@@ -4,9 +4,9 @@
       <!-- 欢迎横幅 + 搜索 -->
       <section class="hero">
         <div class="hero-content">
-          <span class="hero-badge">🧳 发现 · 记录 · 分享</span>
-          <h1>把走过的路，<br /><em>写成别人的光</em></h1>
-          <p class="hero-desc">真实的旅行攻略、用心的路线规划，在旅迹找到下一次出发的灵感。</p>
+          <span class="hero-badge">🔔 欢迎来到任意门</span>
+          <h1>推开任意门，<br /><em>去任何想去的地方</em></h1>
+          <p class="hero-desc">从口袋里掏出下一次出发的灵感：真实攻略、路线规划，还有懂你的旅行推荐。</p>
 
           <div class="hero-search">
             <el-input
@@ -38,13 +38,13 @@
 
         <div class="hero-visual" aria-hidden="true">
           <div class="hero-halo"></div>
-          <span class="hero-globe">🌏</span>
+          <DoraMascot class="hero-dora" />
           <span class="hero-pin pin-a">🏔️</span>
           <span class="hero-pin pin-b">🏝️</span>
           <span class="hero-pin pin-c">🏯</span>
-          <span class="hero-pin pin-d">🎒</span>
+          <span class="hero-pin pin-d">🔔</span>
           <div class="hero-card hero-card-a">📍 杭州 · 西湖<br /><small>2 天 1 晚 · 舒适型</small></div>
-          <div class="hero-card hero-card-b">✨ 下一站，去哪里？</div>
+          <div class="hero-card hero-card-b">🚪 任意门，带你出发！</div>
         </div>
       </section>
 
@@ -128,7 +128,7 @@
       <section class="home-section">
         <div class="section-head">
           <div>
-            <h2 class="section-title">🧭 按兴趣出发</h2>
+            <h2 class="section-title">🔔 按兴趣出发</h2>
             <p class="section-sub">从地域、类型、人群或季节，找到属于你的旅程</p>
           </div>
           <router-link to="/guides" class="more-link">全部攻略 →</router-link>
@@ -186,6 +186,7 @@ import { useRouter } from 'vue-router'
 import GuideCard from '@/components/GuideCard.vue'
 import ScenicCard from '@/components/ScenicCard.vue'
 import LoadingCards from '@/components/LoadingCards.vue'
+import DoraMascot from '@/components/DoraMascot.vue'
 import { getHotGuides, getRecommendGuides } from '@/api/recommend'
 import { getScenicList } from '@/api/scenic'
 import { getCategoryList } from '@/api/category'
@@ -332,9 +333,9 @@ onMounted(() => {
   border-radius: 28px;
   background:
     radial-gradient(circle at 88% 12%, rgba(255, 218, 130, 0.35), transparent 34%),
-    radial-gradient(circle at 8% 96%, rgba(97, 240, 214, 0.25), transparent 38%),
-    linear-gradient(120deg, #0b7e72 0%, #129c8b 46%, #22b8a0 100%);
-  box-shadow: 0 24px 50px rgba(10, 95, 83, 0.2);
+    radial-gradient(circle at 8% 96%, rgba(120, 212, 255, 0.25), transparent 38%),
+    linear-gradient(120deg, #0a6fc4 0%, #1b9df0 46%, #4ec3ff 100%);
+  box-shadow: 0 24px 50px rgba(15, 80, 140, 0.2);
 }
 
 .hero::before {
@@ -397,7 +398,7 @@ onMounted(() => {
   padding: 8px;
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.97);
-  box-shadow: 0 16px 34px rgba(4, 52, 45, 0.25);
+  box-shadow: 0 16px 34px rgba(6, 40, 70, 0.25);
 }
 
 .hero-input {
@@ -467,13 +468,12 @@ onMounted(() => {
   background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 66%);
 }
 
-.hero-globe {
+.hero-dora {
   position: absolute;
-  top: 16%;
+  top: 12%;
   right: 14%;
-  font-size: clamp(110px, 14vw, 176px);
-  line-height: 1;
-  filter: drop-shadow(0 20px 26px rgba(0, 40, 35, 0.28));
+  width: clamp(150px, 15vw, 190px);
+  filter: drop-shadow(0 20px 26px rgba(0, 40, 70, 0.28));
   animation: tg-hero-float 6s ease-in-out infinite;
 }
 
@@ -520,9 +520,9 @@ onMounted(() => {
   border-radius: 14px;
   font-size: 13px;
   line-height: 1.65;
-  color: #13443d;
+  color: #123c5a;
   background: rgba(255, 255, 255, 0.93);
-  box-shadow: 0 14px 28px rgba(2, 44, 38, 0.22);
+  box-shadow: 0 14px 28px rgba(2, 40, 70, 0.22);
 }
 
 .hero-card small {
@@ -607,7 +607,7 @@ onMounted(() => {
 
 .tax-row + .tax-row {
   padding-top: 16px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.15);
+  border-top: 1px dashed rgba(15, 143, 230, 0.15);
 }
 
 .tax-label {
@@ -635,7 +635,7 @@ onMounted(() => {
   padding: 5px 13px;
   border-radius: 999px;
   font-size: 13px;
-  color: #107c6d;
+  color: #0b74c4;
   background: var(--tg-primary-soft);
   transition: all 0.2s ease;
 }
@@ -647,8 +647,8 @@ onMounted(() => {
 }
 
 .tax-chip.is-tag {
-  color: #c2541f;
-  background: #fff4ec;
+  color: #c02a3a;
+  background: #fff7e0;
 }
 
 .tax-chip.is-tag:hover {
@@ -665,9 +665,9 @@ onMounted(() => {
   gap: 20px;
   margin-top: clamp(36px, 5vw, 56px);
   padding: clamp(24px, 3.4vw, 36px) clamp(22px, 3.6vw, 42px);
-  border: 1px solid rgba(255, 138, 76, 0.16);
+  border: 1px solid rgba(230, 57, 70, 0.16);
   border-radius: 24px;
-  background: linear-gradient(115deg, #fff3e9 0%, #fff9f2 45%, #e9f9f4 100%);
+  background: linear-gradient(115deg, #ffe9ec 0%, #fffbf5 45%, #e8f6ff 100%);
 }
 
 .home-cta h2 {

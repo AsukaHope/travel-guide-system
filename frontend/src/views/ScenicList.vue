@@ -298,7 +298,7 @@ onMounted(loadTaxonomy)
   gap: 12px 20px;
   margin-top: 16px;
   padding-top: 16px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.16);
+  border-top: 1px dashed rgba(15, 143, 230, 0.16);
 }
 
 .filter-item {

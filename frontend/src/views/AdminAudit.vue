@@ -55,7 +55,7 @@
                     <CoverImage
                       :image="row.coverImage || ''"
                       :alt="row.title || '攻略封面'"
-                      :seed="row.title || row.destination || '旅迹'"
+                      :seed="row.title || row.destination || '任意门'"
                     />
                   </div>
                   <div class="audit-guide-info">
@@ -303,7 +303,7 @@ onMounted(() => loadGuides(1))
   font-weight: 700;
   color: #ffffff;
   background: var(--tg-primary);
-  box-shadow: 0 6px 14px rgba(22, 160, 133, 0.22);
+  box-shadow: 0 6px 14px rgba(15, 143, 230, 0.22);
 }
 
 .audit-count {
@@ -328,8 +328,8 @@ onMounted(() => loadGuides(1))
 }
 
 .audit-table-card :deep(.el-table) {
-  --el-table-border-color: rgba(22, 160, 133, 0.08);
-  --el-table-header-bg-color: #f7fbfa;
+  --el-table-border-color: rgba(15, 143, 230, 0.08);
+  --el-table-header-bg-color: #f7fcff;
   --el-table-header-text-color: var(--tg-text-secondary);
   font-size: 13px;
 }
@@ -358,7 +358,7 @@ onMounted(() => loadGuides(1))
   height: 64px;
   overflow: hidden;
   border-radius: 10px;
-  background: #eaf6f3;
+  background: #e6f4ff;
 }
 
 .audit-cover :deep(.cover-media) {

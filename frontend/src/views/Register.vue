@@ -1,9 +1,9 @@
 <template>
   <AuthShell
-    title="加入旅迹"
+    title="加入任意门"
     subtitle="注册一个账号，记录并分享你的旅行故事"
-    aside-title="把走过的路，写成别人的光"
-    aside-text="每一次出发都值得被记录，每一篇攻略都可能点亮别人的旅程。"
+    aside-title="你的旅行故事，从这里出发"
+    aside-text="推开任意门，把沿途的风景写成攻略，点亮下一段旅程。"
   >
     <el-form
       ref="formRef"

@@ -2,11 +2,11 @@
   <div class="app-shell">
     <header class="site-header">
       <div class="tg-container header-inner">
-        <router-link to="/" class="brand" aria-label="旅迹首页">
-          <span class="brand-mark" aria-hidden="true">🧭</span>
+        <router-link to="/" class="brand" aria-label="任意门首页">
+          <span class="brand-mark" aria-hidden="true">🚪</span>
           <span class="brand-text">
-            <strong>旅迹</strong>
-            <small>发现世界的另一种方式</small>
+            <strong>任意门</strong>
+            <small>推开任意门，去想去的地方</small>
           </span>
         </router-link>
 
@@ -58,8 +58,8 @@
     <footer class="site-footer">
       <div class="tg-container footer-grid">
         <div class="footer-brand">
-          <div class="footer-logo"><span aria-hidden="true">🧭</span> 旅迹</div>
-          <p>记录旅途中的风景与故事，让每一次出发都有迹可循。</p>
+          <div class="footer-logo"><span aria-hidden="true">🚪</span> 任意门</div>
+          <p>推开任意门，记录旅途中的风景与故事。</p>
         </div>
         <div class="footer-col">
           <h4>发现</h4>
@@ -74,12 +74,12 @@
           <router-link to="/profile">个人中心</router-link>
         </div>
         <div class="footer-col">
-          <h4>关于旅迹</h4>
+          <h4>关于任意门</h4>
           <p class="footer-note">毕业设计 · 基于 Spring Boot 与 Vue 的旅游攻略系统</p>
           <p class="footer-note">发现 · 记录 · 分享</p>
         </div>
       </div>
-      <div class="footer-bottom">© {{ year }} 旅迹 · 用心记录每一段旅程</div>
+      <div class="footer-bottom">© {{ year }} 任意门 · 用心记录每一段旅程</div>
     </footer>
   </div>
 </template>
@@ -169,7 +169,7 @@ onMounted(async () => {
   top: 0;
   z-index: 50;
   background: rgba(255, 255, 255, 0.92);
-  border-bottom: 1px solid rgba(22, 160, 133, 0.1);
+  border-bottom: 1px solid rgba(15, 143, 230, 0.1);
   backdrop-filter: blur(12px);
 }
 
@@ -188,14 +188,26 @@ onMounted(async () => {
 }
 
 .brand-mark {
+  position: relative;
   display: grid;
   place-items: center;
   width: 40px;
   height: 40px;
-  border-radius: 14px;
+  border-radius: 50%;
   font-size: 22px;
-  background: linear-gradient(135deg, #16a085, #57c7b8);
-  box-shadow: 0 6px 14px rgba(22, 160, 133, 0.25);
+  background: linear-gradient(135deg, #0f8fe6, #5fb9f3);
+  border: 2px solid #0a6fc4;
+  box-shadow: 0 6px 14px rgba(15, 143, 230, 0.25);
+}
+
+/* 哆啦A梦风格的小铃铛 */
+.brand-mark::after {
+  content: "🔔";
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  font-size: 13px;
+  line-height: 1;
 }
 
 .brand-text {
@@ -243,8 +255,10 @@ onMounted(async () => {
 
 .nav-link.is-active {
   font-weight: 700;
-  color: var(--tg-primary);
-  background: var(--tg-primary-soft);
+  color: #ffffff;
+  background: linear-gradient(135deg, #0f8fe6, #38b6ff);
+  box-shadow: 0 6px 14px rgba(15, 143, 230, 0.28);
+  border-radius: 999px;
 }
 
 .header-actions {
@@ -277,7 +291,7 @@ onMounted(async () => {
   font-size: 13px;
   font-weight: 700;
   color: #ffffff;
-  background: linear-gradient(135deg, #16a085, #57c7b8);
+  background: linear-gradient(135deg, #0f8fe6, #5fb9f3);
 }
 
 .user-name {

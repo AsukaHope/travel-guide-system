@@ -6,7 +6,7 @@
       :aria-label="`查看攻略：${guide.title || '未命名攻略'}`"
     >
       <div class="guide-cover">
-        <CoverImage :image="guide.coverImage || ''" :alt="guide.title || '攻略封面'" :seed="guide.title || guide.destination || '旅迹'" />
+        <CoverImage :image="guide.coverImage || ''" :alt="guide.title || '攻略封面'" :seed="guide.title || guide.destination || '任意门'" />
         <span v-if="showStatus" class="status-badge" :class="`is-${statusKey}`">{{ statusText }}</span>
         <span v-if="daysNumber > 0" class="days-badge">{{ daysNumber }} 天</span>
       </div>
@@ -83,7 +83,7 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
 
 .guide-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(17, 94, 84, 0.13);
+  box-shadow: 0 16px 36px rgba(10, 70, 125, 0.13);
 }
 
 .guide-link {
@@ -98,7 +98,7 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #eaf6f3;
+  background: #e6f4ff;
 }
 
 .guide-cover :deep(.cover-media) {
@@ -129,16 +129,16 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
   font-weight: 600;
   line-height: 1.7;
   color: #ffffff;
-  background: #f0a020;
+  background: #ffb020;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .status-badge.is-published {
-  background: #16a085;
+  background: #0f8fe6;
 }
 
 .status-badge.is-rejected {
-  background: #e05252;
+  background: #e63946;
 }
 
 .days-badge {
@@ -151,7 +151,7 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
   font-size: 12px;
   line-height: 1.7;
   color: #ffffff;
-  background: rgba(15, 40, 36, 0.58);
+  background: rgba(16, 40, 66, 0.58);
   backdrop-filter: blur(4px);
 }
 
@@ -207,7 +207,7 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
   gap: 10px;
   margin-top: auto;
   padding-top: 12px;
-  border-top: 1px dashed rgba(22, 160, 133, 0.14);
+  border-top: 1px dashed rgba(15, 143, 230, 0.14);
 }
 
 .guide-author {
@@ -222,7 +222,7 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
   font-size: 12px;
   font-weight: 700;
   color: #ffffff;
-  background: linear-gradient(135deg, #16a085, #5fcaba);
+  background: linear-gradient(135deg, #0f8fe6, #5fb9f3);
 }
 
 .author-name {
@@ -250,8 +250,8 @@ const statusText = computed(() => guideStatusLabel(props.guide.status, '未知�
   justify-content: flex-end;
   gap: 8px;
   padding: 10px 16px;
-  background: #fbfefd;
-  border-top: 1px solid rgba(22, 160, 133, 0.08);
+  background: #fbfeff;
+  border-top: 1px solid rgba(15, 143, 230, 0.08);
 }
 
 .guide-actions :deep(.el-button + .el-button) {
