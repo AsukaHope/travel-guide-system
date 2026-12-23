@@ -1,0 +1,594 @@
+/* =====================================================================
+   旅迹 · 全局样式
+   主色：清爽青绿 #16a085；辅色：暖橙 #ff7a45；浅色背景 #f3f9f7
+   ===================================================================== */
+
+:root {
+  /* 旅迹主题变量 */
+  --tg-primary: #16a085;
+  --tg-primary-bright: #1abc9c;
+  --tg-primary-dark: #12806a;
+  --tg-primary-soft: #e8f6f3;
+  --tg-accent: #ff7a45;
+  --tg-accent-soft: #fff3ec;
+  --tg-text: #20332f;
+  --tg-text-secondary: #5c6f6a;
+  --tg-text-muted: #8b9a96;
+  --tg-border: #e2efec;
+  --tg-bg: #f3f9f7;
+  --tg-radius: 16px;
+  --tg-shadow: 0 8px 26px rgba(15, 94, 84, 0.07);
+  --tg-font: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans SC",
+    "Helvetica Neue", Arial, sans-serif;
+
+  /* Element Plus 主色（含派生色，避免仍显示默认蓝色） */
+  --el-color-primary: #16a085;
+  --el-color-primary-light-3: #5cbdaa;
+  --el-color-primary-light-5: #8bd0c2;
+  --el-color-primary-light-7: #b9e3da;
+  --el-color-primary-light-8: #d0ece7;
+  --el-color-primary-light-9: #e8f6f3;
+  --el-color-primary-dark-2: #12806a;
+  --el-border-radius-base: 10px;
+  --el-font-family: var(--tg-font);
+}
+
+/* ---------------------------- 基础重置 ---------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--tg-font);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--tg-text);
+  background: var(--tg-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(26, 188, 156, 0.24);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(22, 160, 133, 0.55);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(22, 160, 133, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 160, 133, 0.42);
+}
+
+/* Element Plus 浮层在窄屏下的宽度约束 */
+.el-dialog {
+  max-width: calc(100vw - 28px);
+  border-radius: 16px;
+}
+
+.el-message-box {
+  max-width: calc(100vw - 32px);
+  border-radius: 16px;
+}
+
+/* ---------------------------- 布局工具 ---------------------------- */
+.tg-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.tg-card {
+  background: #ffffff;
+  border: 1px solid rgba(22, 160, 133, 0.08);
+  border-radius: var(--tg-radius);
+  box-shadow: var(--tg-shadow);
+}
+
+.tg-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.tg-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 26px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.tg-pagination .el-pagination {
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 8px;
+}
+
+.tg-list-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 16px;
+  font-size: 14px;
+  color: var(--tg-text-secondary);
+}
+
+.tg-count strong {
+  margin: 0 3px;
+  font-size: 18px;
+  color: var(--tg-primary);
+  font-weight: 800;
+}
+
+/* 小标签 / 胶囊 */
+.tg-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  max-width: 100%;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--tg-primary-dark);
+  background: var(--tg-primary-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tg-chip.is-warm {
+  color: #c25a1f;
+  background: var(--tg-accent-soft);
+}
+
+.tg-chip.is-plain {
+  color: var(--tg-text-secondary);
+  background: #f4f8f7;
+}
+
+/* 页面顶部横幅（内页通用） */
+.tg-page-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 22px;
+  padding: clamp(24px, 3.6vw, 40px) clamp(20px, 3.6vw, 44px);
+  overflow: hidden;
+  border: 1px solid rgba(22, 160, 133, 0.1);
+  border-radius: 22px;
+  background: linear-gradient(120deg, #e8f8f4 0%, #eff8ff 55%, #fff6ec 100%);
+}
+
+.tg-page-banner::after {
+  content: "🧭";
+  position: absolute;
+  right: 26px;
+  bottom: -26px;
+  font-size: 140px;
+  line-height: 1;
+  opacity: 0.09;
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+
+.tg-page-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.banner-eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--tg-primary);
+}
+
+.tg-page-banner h1 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.5px;
+  color: var(--tg-text);
+}
+
+.tg-page-banner .banner-desc {
+  max-width: 640px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--tg-text-secondary);
+}
+
+/* 加载 / 错误 / 空态 */
+.tg-loading-card {
+  padding: 40px 30px;
+}
+
+.tg-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 46px 20px;
+  text-align: center;
+  color: var(--tg-text-secondary);
+  background: #ffffff;
+  border: 1px dashed rgba(22, 160, 133, 0.22);
+  border-radius: var(--tg-radius);
+}
+
+.tg-error-emoji {
+  margin-bottom: 12px;
+  font-size: 44px;
+  line-height: 1;
+}
+
+.tg-error h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: var(--tg-text);
+}
+
+.tg-error p {
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.tg-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.tg-error-actions .el-button + .el-button {
+  margin-left: 0;
+}
+
+.tg-breadcrumb {
+  margin-bottom: 16px;
+}
+
+.tg-breadcrumb .el-breadcrumb__inner {
+  color: var(--tg-text-secondary);
+  font-weight: 500;
+}
+
+.tg-breadcrumb .el-breadcrumb__item:last-child .el-breadcrumb__inner {
+  color: var(--tg-text);
+  font-weight: 600;
+}
+
+/* 文字操作按钮 */
+.link-btn {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--tg-primary);
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.link-btn.is-danger {
+  color: #e05252;
+}
+
+.link-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 文本截断工具 */
+.line-clamp-1,
+.line-clamp-2,
+.line-clamp-3 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
+
+.line-clamp-1 {
+  -webkit-line-clamp: 1;
+}
+
+.line-clamp-2 {
+  -webkit-line-clamp: 2;
+}
+
+.line-clamp-3 {
+  -webkit-line-clamp: 3;
+}
+
+/* ---------------------------- 富文本正文 ---------------------------- */
+.rich-text {
+  font-size: 16px;
+  line-height: 1.95;
+  color: #33443f;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.rich-text > :first-child {
+  margin-top: 0 !important;
+}
+
+.rich-text > :last-child {
+  margin-bottom: 0 !important;
+}
+
+.rich-text p {
+  margin: 0 0 1em;
+}
+
+.rich-text h1,
+.rich-text h2,
+.rich-text h3,
+.rich-text h4,
+.rich-text h5,
+.rich-text h6 {
+  margin: 1.35em 0 0.6em;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--tg-text);
+}
+
+.rich-text h1 {
+  font-size: 1.7em;
+}
+
+.rich-text h2 {
+  font-size: 1.42em;
+}
+
+.rich-text h3 {
+  font-size: 1.2em;
+}
+
+.rich-text h4 {
+  font-size: 1.06em;
+}
+
+.rich-text a {
+  color: var(--tg-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.rich-text strong,
+.rich-text b {
+  font-weight: 700;
+  color: var(--tg-text);
+}
+
+.rich-text img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto;
+  border-radius: 12px;
+}
+
+.rich-text ul,
+.rich-text ol {
+  margin: 0 0 1em;
+  padding-left: 1.5em;
+  list-style: revert;
+}
+
+.rich-text ul {
+  list-style-type: disc;
+}
+
+.rich-text ol {
+  list-style-type: decimal;
+}
+
+.rich-text li {
+  margin: 0.35em 0;
+}
+
+.rich-text blockquote {
+  margin: 16px 0;
+  padding: 10px 16px;
+  border-left: 4px solid var(--tg-primary);
+  border-radius: 0 10px 10px 0;
+  background: var(--tg-primary-soft);
+  color: var(--tg-text-secondary);
+}
+
+.rich-text blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.rich-text pre {
+  margin: 16px 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: #f4faf8;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.rich-text code {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #eef7f4;
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  font-size: 0.92em;
+}
+
+.rich-text pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.rich-text table {
+  width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.rich-text th,
+.rich-text td {
+  padding: 8px 10px;
+  border: 1px solid var(--tg-border);
+  text-align: left;
+}
+
+.rich-text th {
+  background: #f5fbf9;
+  font-weight: 600;
+}
+
+.rich-text hr {
+  margin: 24px 0;
+  border: none;
+  border-top: 1px dashed var(--tg-border);
+}
+
+.rich-text iframe,
+.rich-text video {
+  max-width: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
+/* ---------------------------- 响应式 ---------------------------- */
+@media (max-width: 960px) {
+  .tg-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .tg-container {
+    padding: 0 14px;
+  }
+
+  .tg-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tg-page-banner {
+    border-radius: 18px;
+  }
+
+  .tg-page-banner::after {
+    font-size: 104px;
+    right: 8px;
+  }
+
+  .rich-text {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
