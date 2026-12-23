@@ -470,9 +470,9 @@ onMounted(() => {
 
 .hero-dora {
   position: absolute;
-  top: 12%;
-  right: 14%;
-  width: clamp(150px, 15vw, 190px);
+  top: 5%;
+  right: 17%;
+  width: clamp(165px, 16vw, 205px);
   filter: drop-shadow(0 20px 26px rgba(0, 40, 70, 0.28));
   animation: tg-hero-float 6s ease-in-out infinite;
 }

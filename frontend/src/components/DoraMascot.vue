@@ -1,6 +1,6 @@
 <template>
-  <!-- 哆啦A梦头像：来自网络的图片素材，已去除背景处理为透明 PNG（仅用于学习/演示） -->
-  <img class="dora-mascot" :src="doraAvatar" alt="哆啦A梦头像" draggable="false" />
+  <!-- 用户提供的任意门哆啦A梦图片（已去除棋盘格背景处理为透明 PNG，仅用于学习/演示） -->
+  <img class="dora-mascot" :src="doraAvatar" alt="哆啦A梦从任意门里走出来" draggable="false" />
 </template>
 
 <script setup>

@@ -146,10 +146,10 @@ const year = new Date().getFullYear()
 
 .art-dora {
   position: absolute;
-  top: 20%;
+  top: 4%;
   left: 0;
   right: 0;
-  width: 136px;
+  width: 118px;
   margin: 0 auto;
   filter: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.22));
   animation: tg-float 5.5s ease-in-out infinite;
