@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory, createWebHashHistory } from 'vue-router'
+import { createRouter, createWebHistory } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import MainLayout from '@/layout/MainLayout.vue'
 import { useUserStore } from '@/stores/user'
@@ -108,11 +108,8 @@ const routes = [
   }
 ]
 
-// GitHub Pages 静态演示使用 hash 路由（无需服务端重写规则）；本地开发/部署仍用 history 路由
-const routerHistory = import.meta.env.VITE_DEMO === 'true' ? createWebHashHistory() : createWebHistory()
-
 const router = createRouter({
-  history: routerHistory,
+  history: createWebHistory(),
   routes,
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition

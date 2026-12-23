@@ -1,15 +1,10 @@
 import axios from 'axios'
 import { ElMessage } from 'element-plus'
-import mockAdapter from '@/demo/mockAdapter'
-
-// GitHub Pages 静态演示模式：不请求后端，改用内置模拟数据（见 src/demo/mockAdapter.js）
-const DEMO_MODE = import.meta.env.VITE_DEMO === 'true'
 
 // 统一 axios 实例：baseURL=/api（开发环境由 Vite 代理到 http://localhost:8080）
 const request = axios.create({
   baseURL: '/api',
-  timeout: 15000,
-  ...(DEMO_MODE ? { adapter: mockAdapter } : {})
+  timeout: 15000
 })
 
 // 请求拦截器：从 localStorage 取 tg_token，附加 Authorization: Bearer <token>
@@ -44,13 +39,6 @@ function handleUnauthorized() {
   window.setTimeout(() => {
     redirecting = false
   }, 1500)
-  if (DEMO_MODE) {
-    // 演示版用 hash 路由：在 #/login?redirect=... 中带上当前路由
-    const currentHash = window.location.hash.replace(/^#/, '') || '/'
-    if (/^\/login(\?|$)/.test(currentHash) || /^\/register(\?|$)/.test(currentHash)) return
-    window.location.hash = `#/login?redirect=${encodeURIComponent(currentHash)}`
-    return
-  }
   const { pathname, search, hash } = window.location
   if (pathname === '/login' || pathname === '/register') return
   const current = pathname + search + hash
