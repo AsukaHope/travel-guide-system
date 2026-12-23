@@ -129,6 +129,7 @@ public class GuideAssembler {
         vo.setTimeType(base.getTimeType());
         vo.setSummary(base.getSummary());
         vo.setContent(g.getContent());
+        vo.setImages(parseImages(g.getImages()));
         vo.setViews(g.getViews());
         vo.setFavoriteCount(base.getFavoriteCount());
         vo.setCommentCount(base.getCommentCount());
@@ -153,5 +154,20 @@ public class GuideAssembler {
                         .orderByAsc(RouteNode::getId));
         vo.setRouteNodes(nodes);
         return vo;
+    }
+
+    /** 把数据库中的逗号分隔图片串解析为列表 */
+    private static List<String> parseImages(String images) {
+        List<String> list = new ArrayList<>();
+        if (images == null || images.trim().isEmpty()) {
+            return list;
+        }
+        for (String part : images.split(",")) {
+            String s = part.trim();
+            if (!s.isEmpty()) {
+                list.add(s);
+            }
+        }
+        return list;
     }
 }

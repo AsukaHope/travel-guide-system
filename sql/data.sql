@@ -107,3 +107,15 @@ SELECT s.id, t.id FROM scenic_spot s, tag t WHERE
   (s.name='张家界国家森林公园' AND t.name IN ('自然风光','摄影打卡','徒步探险')) OR
   (s.name='大理古城'       AND t.name IN ('人文历史','摄影打卡','休闲度假','美食探店')) OR
   (s.name='三亚亚龙湾'     AND t.name IN ('亲子游玩','休闲度假','摄影打卡'));
+
+-- ---------------------------------------------------------------------
+-- 5. 景区相册（多张图片：封面 + 各景点/行程节点配图）
+-- ---------------------------------------------------------------------
+UPDATE scenic_spot SET images = '/images/scenic/xihu.jpg,/images/nodes/xihu/1.jpg,/images/nodes/xihu/5.jpg,/images/nodes/xihu/6.jpg,/images/nodes/xihu/8.jpg,/images/nodes/xihu/9.jpg' WHERE name='西湖风景名胜区';
+UPDATE scenic_spot SET images = '/images/scenic/gugong.jpg,/images/nodes/gugong/1.jpg,/images/nodes/gugong/2.jpg,/images/nodes/gugong/5.jpg,/images/nodes/gugong/9.jpg' WHERE name='故宫博物院';
+UPDATE scenic_spot SET images = '/images/scenic/jiuzhaigou.jpg,/images/nodes/jiuzhaigou/2.jpg,/images/nodes/jiuzhaigou/3.jpg,/images/nodes/jiuzhaigou/4.jpg,/images/nodes/jiuzhaigou/5.jpg,/images/nodes/jiuzhaigou/7.jpg' WHERE name='九寨沟风景名胜区';
+UPDATE scenic_spot SET images = '/images/scenic/gulangyu.jpg,/images/nodes/gulangyu/3.jpg,/images/nodes/gulangyu/4.jpg,/images/nodes/gulangyu/5.jpg,/images/nodes/gulangyu/6.jpg' WHERE name='鼓浪屿';
+UPDATE scenic_spot SET images = '/images/scenic/huangshan.jpg,/images/nodes/huangshan/2.jpg,/images/nodes/huangshan/4.jpg,/images/nodes/huangshan/5.jpg,/images/nodes/huangshan/7.jpg,/images/nodes/huangshan/9.jpg' WHERE name='黄山风景区';
+UPDATE scenic_spot SET images = '/images/scenic/sanya.jpg,/images/nodes/sanya/2.jpg,/images/nodes/sanya/3.jpg,/images/nodes/sanya/7.jpg,/images/nodes/sanya/8.jpg' WHERE name='三亚亚龙湾';
+UPDATE scenic_spot SET images = '/images/scenic/zhangjiajie.jpg,/images/nodes/zhangjiajie/1.jpg,/images/nodes/zhangjiajie/3.jpg,/images/nodes/zhangjiajie/4.jpg,/images/nodes/zhangjiajie/6.jpg,/images/nodes/zhangjiajie/8.jpg' WHERE name='张家界国家森林公园';
+UPDATE scenic_spot SET images = '/images/scenic/dali.jpg,/images/nodes/dali/1.jpg,/images/nodes/dali/2.jpg,/images/nodes/dali/3.jpg,/images/nodes/dali/6.jpg,/images/nodes/dali/8.jpg' WHERE name='大理古城';

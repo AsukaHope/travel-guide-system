@@ -78,6 +78,25 @@
               <el-empty v-else :image-size="80" description="作者还没有填写正文内容" />
             </article>
 
+            <!-- 攻略相册 -->
+            <section v-if="guideImages.length" class="detail-gallery tg-card">
+              <h2 class="block-title">📷 旅行相册</h2>
+              <p class="block-sub">共 {{ guideImages.length }} 张 · 点击图片可查看大图</p>
+              <div class="gallery-grid">
+                <el-image
+                  v-for="(img, index) in guideImages"
+                  :key="img + index"
+                  :src="img"
+                  :preview-src-list="guideImages"
+                  :initial-index="index"
+                  fit="cover"
+                  class="gallery-item"
+                  preview-teleported
+                  lazy
+                />
+              </div>
+            </section>
+
             <!-- 路线节点 -->
             <section v-if="routeNodes.length" class="detail-route tg-card">
               <h2 class="block-title">🧭 行程路线</h2>
@@ -91,21 +110,32 @@
                   :color="index === 0 ? '#0f8fe6' : '#8ed0f8'"
                 >
                   <div class="route-node">
-                    <div class="route-node-head">
-                      <h3>{{ node.name || '未命名节点' }}</h3>
-                      <div class="route-node-meta">
-                        <span v-if="node.duration" class="tg-chip">⏱️ {{ node.duration }}</span>
-                        <span
-                          v-if="node.cost !== null && node.cost !== undefined && node.cost !== ''"
-                          class="tg-chip is-warm"
-                        >
-                          💰 ¥{{ node.cost }}
-                        </span>
+                    <el-image
+                      v-if="node.imageUrl"
+                      class="route-node-photo"
+                      :src="node.imageUrl"
+                      :preview-src-list="[node.imageUrl]"
+                      fit="cover"
+                      preview-teleported
+                      lazy
+                    />
+                    <div class="route-node-body">
+                      <div class="route-node-head">
+                        <h3>{{ node.name || '未命名节点' }}</h3>
+                        <div class="route-node-meta">
+                          <span v-if="node.duration" class="tg-chip">⏱️ {{ node.duration }}</span>
+                          <span
+                            v-if="node.cost !== null && node.cost !== undefined && node.cost !== ''"
+                            class="tg-chip is-warm"
+                          >
+                            💰 ¥{{ node.cost }}
+                          </span>
+                        </div>
                       </div>
-                    </div>
-                    <p v-if="node.description" class="route-desc">{{ node.description }}</p>
-                    <div v-if="node.tips" class="route-tips">
-                      <span>💡 小贴士</span>{{ node.tips }}
+                      <p v-if="node.description" class="route-desc">{{ node.description }}</p>
+                      <div v-if="node.tips" class="route-tips">
+                        <span>💡 小贴士</span>{{ node.tips }}
+                      </div>
                     </div>
                   </div>
                 </el-timeline-item>
@@ -364,6 +394,11 @@ const tags = computed(() => (guide.value && Array.isArray(guide.value.tags) ? gu
 const routeNodes = computed(() => {
   const list = guide.value && Array.isArray(guide.value.routeNodes) ? guide.value.routeNodes : []
   return [...list].sort((a, b) => Number(a.seq ?? 0) - Number(b.seq ?? 0))
+})
+
+const guideImages = computed(() => {
+  const imgs = guide.value && Array.isArray(guide.value.images) ? guide.value.images : []
+  return imgs.filter(Boolean)
 })
 
 const sanitizedContent = computed(() => sanitizeHtml(guide.value && guide.value.content ? guide.value.content : ''))
@@ -917,6 +952,39 @@ watch(
 }
 
 /* ------------------------------- 路线节点 ------------------------------- */
+/* ------------------------------- 攻略相册 ------------------------------- */
+.detail-gallery {
+  padding: 24px 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.gallery-item {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(15, 143, 230, 0.14);
+  cursor: zoom-in;
+}
+
+.gallery-item :deep(img) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover :deep(img) {
+  transform: scale(1.05);
+}
+
 .detail-route {
   padding: 26px 30px 14px;
 }
@@ -938,7 +1006,25 @@ watch(
 }
 
 .route-node {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
   padding: 2px 0 8px;
+}
+
+.route-node-photo {
+  flex: 0 0 168px;
+  width: 168px;
+  height: 126px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(15, 143, 230, 0.14);
+  cursor: zoom-in;
+}
+
+.route-node-body {
+  flex: 1;
+  min-width: 0;
 }
 
 .route-node-head {
@@ -1267,10 +1353,26 @@ watch(
 @media (max-width: 640px) {
   .detail-header,
   .detail-content,
+  .detail-gallery,
   .detail-route,
   .detail-tags-card,
   .comments-card {
     padding: 18px 16px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .route-node {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .route-node-photo {
+    flex: none;
+    width: 100%;
+    height: 180px;
   }
 
   .detail-side .side-card {

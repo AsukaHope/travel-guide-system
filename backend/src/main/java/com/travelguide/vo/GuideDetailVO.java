@@ -12,6 +12,8 @@ public class GuideDetailVO {
     private Long id;
     private String title;
     private String coverImage;
+    /** 攻略相册图片列表 */
+    private List<String> images;
     private String destination;
     private Long scenicSpotId;
     private String scenicSpotName;

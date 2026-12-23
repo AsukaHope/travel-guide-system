@@ -23,6 +23,8 @@ public class ScenicSpot {
     private String traffic;
     private String tips;
     private String coverImage;
+    /** 景区相册：图片 URL 列表（逗号分隔） */
+    private String images;
     private Integer views;
     private Integer status;
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")

@@ -62,6 +62,24 @@
           </section>
         </div>
 
+        <section v-if="galleryImages.length" class="scenic-gallery tg-card">
+          <h2 class="scenic-gallery-title">📷 景区相册</h2>
+          <p class="scenic-gallery-sub">共 {{ galleryImages.length }} 张 · 点击图片可查看大图</p>
+          <div class="scenic-gallery-grid">
+            <el-image
+              v-for="(img, index) in galleryImages"
+              :key="img + index"
+              :src="img"
+              :preview-src-list="galleryImages"
+              :initial-index="index"
+              fit="cover"
+              class="scenic-gallery-item"
+              preview-teleported
+              lazy
+            />
+          </div>
+        </section>
+
         <section v-if="relatedGuides.length" class="related-section">
           <div class="section-head">
             <h2 class="section-title">📖 关于这里的攻略</h2>
@@ -104,6 +122,11 @@ const relatedGuides = ref([])
 let detailRequestSeq = 0
 
 const tags = computed(() => (scenic.value && Array.isArray(scenic.value.tags) ? scenic.value.tags : []))
+
+const galleryImages = computed(() => {
+  const imgs = scenic.value && Array.isArray(scenic.value.images) ? scenic.value.images : []
+  return imgs.filter(Boolean)
+})
 
 const shortName = computed(() => {
   const name = (scenic.value && scenic.value.name) || ''
@@ -388,6 +411,63 @@ watch(
 
   .scenic-hero-info {
     padding: 20px 16px 22px;
+  }
+}
+
+/* ------------------------------- 景区相册 ------------------------------- */
+.scenic-gallery {
+  margin-top: 22px;
+  padding: 24px 28px;
+}
+
+.scenic-gallery-title {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--tg-text);
+}
+
+.scenic-gallery-sub {
+  margin: 0;
+  font-size: 13px;
+  color: var(--tg-text-secondary);
+}
+
+.scenic-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.scenic-gallery-item {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(15, 143, 230, 0.14);
+  cursor: zoom-in;
+}
+
+.scenic-gallery-item :deep(img) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.scenic-gallery-item:hover :deep(img) {
+  transform: scale(1.05);
+}
+
+@media (max-width: 640px) {
+  .scenic-gallery {
+    padding: 18px 16px;
+  }
+
+  .scenic-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 </style>

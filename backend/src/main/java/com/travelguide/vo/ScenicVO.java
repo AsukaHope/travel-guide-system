@@ -17,6 +17,8 @@ public class ScenicVO {
     private String traffic;
     private String tips;
     private String coverImage;
+    /** 景区相册图片列表 */
+    private List<String> images;
     private Integer views;
     private Integer status;
     private List<TagVO> tags;

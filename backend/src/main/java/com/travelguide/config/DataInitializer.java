@@ -492,9 +492,20 @@ public class DataInitializer implements CommandLineRunner {
                 guideTagMapper.insert(relation);
             }
         }
+        // 节点配图：/images/nodes/{slug}/{seq}.jpg（slug 取自封面图文件名，如 xihu）
+        String slug = coverImage == null ? "" : coverImage.substring(coverImage.lastIndexOf('/') + 1).replace(".jpg", "");
         for (RouteNode node : nodes) {
             node.setGuideId(guide.getId());
+            node.setImageUrl("/images/nodes/" + slug + "/" + node.getSeq() + ".jpg");
             routeNodeMapper.insert(node);
+        }
+        // 攻略相册：取前 6 个节点的配图
+        if (!nodes.isEmpty()) {
+            String gallery = nodes.stream().limit(6)
+                    .map(RouteNode::getImageUrl)
+                    .collect(Collectors.joining(","));
+            guide.setImages(gallery);
+            guideMapper.updateById(guide);
         }
     }
 

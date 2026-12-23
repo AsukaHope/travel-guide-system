@@ -181,6 +181,7 @@ public class ScenicService {
             vo.setTraffic(spot.getTraffic());
             vo.setTips(spot.getTips());
             vo.setCoverImage(spot.getCoverImage());
+            vo.setImages(parseImages(spot.getImages()));
             vo.setViews(spot.getViews());
             vo.setStatus(spot.getStatus());
             List<TagVO> tags = new ArrayList<>();
@@ -194,6 +195,20 @@ public class ScenicService {
             result.add(vo);
         }
         return result;
+    }
+
+    private static List<String> parseImages(String images) {
+        List<String> list = new ArrayList<>();
+        if (images == null || images.trim().isEmpty()) {
+            return list;
+        }
+        for (String part : images.split(",")) {
+            String s = part.trim();
+            if (!s.isEmpty()) {
+                list.add(s);
+            }
+        }
+        return list;
     }
 
     private static long normalizePage(long page) {

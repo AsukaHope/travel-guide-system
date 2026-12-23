@@ -21,6 +21,8 @@ public class RouteNode {
     private String duration;
     private Integer cost;
     private String tips;
+    /** 节点配图 URL */
+    private String imageUrl;
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime createdAt;
 }

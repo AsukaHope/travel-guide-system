@@ -17,6 +17,8 @@ public class Guide {
     private Long userId;
     private String title;
     private String coverImage;
+    /** 攻略相册：图片 URL 列表（逗号分隔） */
+    private String images;
     private String destination;
     private Long scenicSpotId;
     private Integer days;
